@@ -159,37 +159,37 @@ export class TechniqueManager {
           // { name: 'Spinning Outside Slap Kick', expertiseLevel: 'None', file: 'smol-beitat-magal-gvoa.wav', category: 'Kicks', priority: 'low', selected: true, weight: 1, targetLevel: 'HEAD', side: 'LEFT' },
 
           //Kinfe
-          { name: 'Right Hand Knife Top Front Attack', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'yamin-tokef-me-lefanim-tkifat-sakin-me-lemala.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'HEAD', side: 'RIGHT' },
-          { name: 'Left Hand Knife Top Front Attack', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'smol-tokef-me-lefanim-tkifat-sakin-me-lemala.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'HEAD', side: 'LEFT' },
+          { name: 'Right Hand Knife Top Front Attack', expertiseLevel: 'green', modes: [MODES.RESPONDING], file: 'yamin-tokef-me-lefanim-tkifat-sakin-me-lemala.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'HEAD', side: 'RIGHT' },
+          { name: 'Left Hand Knife Top Front Attack', expertiseLevel: 'green', modes: [MODES.RESPONDING], file: 'smol-tokef-me-lefanim-tkifat-sakin-me-lemala.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'HEAD', side: 'LEFT' },
 
-          { name: 'Right Hand Knife Ribs Side Attack', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'yamin-tokef-me-lefanim-tkifat-sakin-le-tslaot.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'RIGHT' },
-          { name: 'Left Hand Knife Ribs Side Attack', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'smol-tokef-me-lefanim-tkifat-sakin-le-tslaot.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'LEFT' },
+          { name: 'Right Hand Knife Ribs Side Attack', expertiseLevel: 'green', modes: [MODES.RESPONDING], file: 'yamin-tokef-me-lefanim-tkifat-sakin-le-tslaot.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'RIGHT' },
+          { name: 'Left Hand Knife Ribs Side Attack', expertiseLevel: 'green', modes: [MODES.RESPONDING], file: 'smol-tokef-me-lefanim-tkifat-sakin-le-tslaot.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'LEFT' },
 
-          { name: 'Right Hand Knife Stomach Side Attack', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'yamin-tokef-me-lefanim-tkifat-sakin-le-beten.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'RIGHT' },
-          { name: 'Left Hand Knife Stomach Side Attack', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'smol-tokef-me-lefanim-tkifat-sakin-le-beten.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'LEFT' },
+          { name: 'Right Hand Knife Stomach Side Attack', expertiseLevel: 'green', modes: [MODES.RESPONDING], file: 'yamin-tokef-me-lefanim-tkifat-sakin-le-beten.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'RIGHT' },
+          { name: 'Left Hand Knife Stomach Side Attack', expertiseLevel: 'green', modes: [MODES.RESPONDING], file: 'smol-tokef-me-lefanim-tkifat-sakin-le-beten.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'LEFT' },
 
-          { name: 'Right Hand Knife Bottom Front Attack', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'yamin-tokef-lefanim-tkifat-sakin-me-lamata.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'RIGHT' },
-          { name: 'Left Hand Knife Bottom Front Attack', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'smol-tokef-lefanim-tkifat-sakin-me-lamata.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'LEFT' },
-
-
-          { name: 'Left Hand Knife Top Back Attack', expertiseLevel: 'None', modes:[MODES.RESPONDING], file: 'smol-dkirat-gav-mi-lemala.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'BACK', side: 'LEFT' },
-          { name: 'Right Hand Knife Top Back Attack', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'yamin-dkirat-gav-mi-lemamala.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'BACK', side: 'RIGHT' },
+          { name: 'Right Hand Knife Bottom Front Attack', expertiseLevel: 'green', modes: [MODES.RESPONDING], file: 'yamin-tokef-lefanim-tkifat-sakin-me-lamata.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'RIGHT' },
+          { name: 'Left Hand Knife Bottom Front Attack', expertiseLevel: 'green', modes: [MODES.RESPONDING], file: 'smol-tokef-lefanim-tkifat-sakin-me-lamata.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'LEFT' },
 
 
-          { name: 'Left Attacker Attacks From Side Upfront', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'smol-tokef-me-ha-tsad-tkifat-sakin-melafanim-me-lemala.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'HEAD', side: 'LEFT' },
-          { name: 'Right Attacker Attacks From Side Upfront', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'yamin-tokef-me-ha-tsad-tkifat-sakin-melafanim-me-lemala.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'HEAD', side: 'RIGHT' },
+          { name: 'Left Hand Knife Top Back Attack', expertiseLevel: 'green', modes:[MODES.RESPONDING], file: 'smol-dkirat-gav-mi-lemala.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'BACK', side: 'LEFT' },
+          { name: 'Right Hand Knife Top Back Attack', expertiseLevel: 'green', modes: [MODES.RESPONDING], file: 'yamin-dkirat-gav-mi-lemamala.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'BACK', side: 'RIGHT' },
 
-          { name: 'Left Attacker  Attacks From Back Side Up ', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'smol-tokef-me-ha-tsad-tkifat-sakin-meahor-me-lemala.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'HEAD', side: 'LEFT' },
-          { name: 'Right Attacker  Attacks From Back Side Up ', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'yamin-tokef-me-ha-tsad-tkifat-sakin-meahor-me-lemala.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'HEAD', side: 'RIGHT' },
 
-          { name: 'Left Attacker Attacks From Side Infront', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'smol-tokef-me-ha-tsad-tkifat-sakin-melefanim-me-kadima.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'LEFT' },
-          { name: 'Right Attacker Attacks From Side Infront', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'yamin-tokef-me-ha-tsad-tkifat-sakin-melefanim-me-kadima.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'RIGHT' },
+          { name: 'Left Attacker Attacks From Side Upfront', expertiseLevel: 'green', modes: [MODES.RESPONDING], file: 'smol-tokef-me-ha-tsad-tkifat-sakin-melafanim-me-lemala.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'HEAD', side: 'LEFT' },
+          { name: 'Right Attacker Attacks From Side Upfront', expertiseLevel: 'green', modes: [MODES.RESPONDING], file: 'yamin-tokef-me-ha-tsad-tkifat-sakin-melafanim-me-lemala.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'HEAD', side: 'RIGHT' },
 
-          { name: 'Left Attacker Attacks From Side Back', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'smol-tokef-me-ha-tsad-tkifat-sakin-meahira.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'LEFT' },
-          { name: 'Right Attacker Attacks From Side Back', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'yamin-tokef-me-ha-tsad-tkifat-sakin-meahira.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'RIGHT' },
+          { name: 'Left Attacker  Attacks From Back Side Up ', expertiseLevel: 'green', modes: [MODES.RESPONDING], file: 'smol-tokef-me-ha-tsad-tkifat-sakin-meahor-me-lemala.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'HEAD', side: 'LEFT' },
+          { name: 'Right Attacker  Attacks From Back Side Up ', expertiseLevel: 'green', modes: [MODES.RESPONDING], file: 'yamin-tokef-me-ha-tsad-tkifat-sakin-meahor-me-lemala.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'HEAD', side: 'RIGHT' },
 
-          { name: 'Left Attacker Attacks From Side Bottom', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'smol-tokef-me-ha-tsad-tkifat-sakin-melefanim-me-lemata.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'LEFT' },
-          { name: 'Right Attacker Attacks From Side Bottom', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'yamin-tokef-me-ha-tsad-tkifat-sakin-melefanim-me-lemata.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'RIGHT' },
+          { name: 'Left Attacker Attacks From Side Infront', expertiseLevel: 'green', modes: [MODES.RESPONDING], file: 'smol-tokef-me-ha-tsad-tkifat-sakin-melefanim-me-kadima.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'LEFT' },
+          { name: 'Right Attacker Attacks From Side Infront', expertiseLevel: 'green', modes: [MODES.RESPONDING], file: 'yamin-tokef-me-ha-tsad-tkifat-sakin-melefanim-me-kadima.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'RIGHT' },
+
+          { name: 'Left Attacker Attacks From Side Back', expertiseLevel: 'green', modes: [MODES.RESPONDING], file: 'smol-tokef-me-ha-tsad-tkifat-sakin-meahira.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'LEFT' },
+          { name: 'Right Attacker Attacks From Side Back', expertiseLevel: 'green', modes: [MODES.RESPONDING], file: 'yamin-tokef-me-ha-tsad-tkifat-sakin-meahira.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'RIGHT' },
+
+          { name: 'Left Attacker Attacks From Side Bottom', expertiseLevel: 'green', modes: [MODES.RESPONDING], file: 'smol-tokef-me-ha-tsad-tkifat-sakin-melefanim-me-lemata.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'LEFT' },
+          { name: 'Right Attacker Attacks From Side Bottom', expertiseLevel: 'green', modes: [MODES.RESPONDING], file: 'yamin-tokef-me-ha-tsad-tkifat-sakin-melefanim-me-lemata.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'RIGHT' },
 
           { name: 'Left Attacker Attacks From Side  Bottom Behind', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'smol-tokef-me-ha-tsad-tkifat-sakin-meahor-me-lemata.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'LEFT' },
           { name: 'Right Attacker Attacks From Side  Bottom Behind', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'yamin-tokef-me-ha-tsad-tkifat-sakin-meahor-me-lemata.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'RIGHT' },
@@ -212,8 +212,8 @@ export class TechniqueManager {
           { name: 'Right Defence Against Straight Attack From Side. Live Side', expertiseLevel: 'None', modes: [MODES.PERFORMING], file: 'yamin-hagan-neged-dkira-yashara-mehatsad-tsad-hay.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'RIGHT' },
 
 
-          { name: 'Left Defence Against Oriental Knife Attack. Hands', expertiseLevel: 'None', modes: [MODES.PERFORMING], file: 'smol-hagana-neged-dkira-mizrahit-yad.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'LEFT' },
-          { name: 'Right Defence Against Oriental Knife Attack. Hands', expertiseLevel: 'None', modes: [MODES.PERFORMING], file: 'yamin-hagana-neged-dkira-mizrahit-yad.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'RIGHT' },
+          { name: 'Left Defence Against Oriental Knife Attack. Hands', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'smol-hagana-neged-dkira-mizrahit-yad.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'LEFT' },
+          { name: 'Right Defence Against Oriental Knife Attack. Hands', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'yamin-hagana-neged-dkira-mizrahit-yad.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'RIGHT' },
 
           { name: 'Left Defence Against Straight Bottom Attack', expertiseLevel: 'None', modes: [MODES.PERFORMING], file: 'smol-hagan-neged-dkira-yashara-nemuha.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'LEFT' },
           { name: 'Right Defence Against Straight Bottom Attack', expertiseLevel: 'None', modes: [MODES.PERFORMING], file: 'yamin-hagan-neged-dkira-yashara-nemuha.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'RIGHT' },

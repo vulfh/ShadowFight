@@ -191,19 +191,19 @@ export class TechniqueManager {
           { name: 'Left Attacker Attacks From Side Bottom', expertiseLevel: 'green', modes: [MODES.RESPONDING], file: 'smol-tokef-me-ha-tsad-tkifat-sakin-melefanim-me-lemata.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'LEFT' },
           { name: 'Right Attacker Attacks From Side Bottom', expertiseLevel: 'green', modes: [MODES.RESPONDING], file: 'yamin-tokef-me-ha-tsad-tkifat-sakin-melefanim-me-lemata.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'RIGHT' },
 
-          { name: 'Left Attacker Attacks From Side  Bottom Behind', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'smol-tokef-me-ha-tsad-tkifat-sakin-meahor-me-lemata.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'LEFT' },
-          { name: 'Right Attacker Attacks From Side  Bottom Behind', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'yamin-tokef-me-ha-tsad-tkifat-sakin-meahor-me-lemata.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'RIGHT' },
+          { name: 'Left Attacker Attacks From Side  Bottom Behind', expertiseLevel: 'green', modes: [MODES.RESPONDING], file: 'smol-tokef-me-ha-tsad-tkifat-sakin-meahor-me-lemata.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'LEFT' },
+          { name: 'Right Attacker Attacks From Side  Bottom Behind', expertiseLevel: 'green', modes: [MODES.RESPONDING], file: 'yamin-tokef-me-ha-tsad-tkifat-sakin-meahor-me-lemata.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'RIGHT' },
 
 
           { name: 'Left Attacker Attacks From Side. Straight Attack', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'smol-tkifa-mehtsad-dkira-yashara.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'LEFT' },
           { name: 'Right Attacker Attacks From Side. Straight Attack', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'yamin-tkifa-mehtsad-dkira-yashara.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'RIGHT' },
 
 
-          { name: 'Right Hand Knife Threat To Left Neck Next to Wall', expertiseLevel: 'None', modes:[MODES.RESPONDING], file: 'smol-iyum-sakin-leorek-smol-leyad-kir.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
-          { name: 'Left Hand Knife Threat To Right Neck Next To Wall', expertiseLevel: 'None', modes:[MODES.RESPONDING], file: 'yamin-iyum-sakin-leorek-smol-leyad-kir.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'NECK', side: 'LEFT' },
+          { name: 'Right Hand Knife Threat To Left Neck Next to Wall', expertiseLevel: 'blue', modes:[MODES.RESPONDING], file: 'smol-iyum-sakin-leorek-smol-leyad-kir.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
+          { name: 'Left Hand Knife Threat To Right Neck Next To Wall', expertiseLevel: 'blue', modes:[MODES.RESPONDING], file: 'yamin-iyum-sakin-leorek-smol-leyad-kir.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'NECK', side: 'LEFT' },
 
-          { name: 'Left Hand Knife Threat Blade To Throat', expertiseLevel: 'None', modes:[MODES.RESPONDING], file: 'smol-iyum-sakin-lahav-legurgoret-yad-kfufa-leyad-akir.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'NECK', side: 'LEFT' },
-          { name: 'Right Hand Knife Threat To Right Neck', expertiseLevel: 'None', modes:[MODES.RESPONDING], file: 'yamin-iyum-sakin-lahav-legurgoret-yad-kfufa-leyad-akir.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
+          { name: 'Left Hand Knife Threat Blade To Throat', expertiseLevel: 'blue', modes:[MODES.RESPONDING], file: 'smol-iyum-sakin-lahav-legurgoret-yad-kfufa-leyad-akir.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'NECK', side: 'LEFT' },
+          { name: 'Right Hand Knife Threat To Right Neck', expertiseLevel: 'blue', modes:[MODES.RESPONDING], file: 'yamin-iyum-sakin-lahav-legurgoret-yad-kfufa-leyad-akir.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
 
           { name: 'Left Defence Against Straight Attack From Side. Dead Side', expertiseLevel: 'None', modes: [MODES.PERFORMING], file: 'smol-hagan-neged-dkira-yashara-mehatsad-tsad-met.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'LEFT' },
           { name: 'Right Defence Against Straight Attack From Side. Dead Side', expertiseLevel: 'None', modes: [MODES.PERFORMING], file: 'yamin-hagan-neged-dkira-yashara-mehatsad-tsad-met.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'RIGHT' },
@@ -221,21 +221,21 @@ export class TechniqueManager {
           { name: 'Left Internal Defence Against Straight Attack From Side. Live Side', expertiseLevel: 'None', modes: [MODES.PERFORMING], file: 'smol-hagana-pnimit-neged-dkira-yashara-meatsad-tsad-hay.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'LEFT' },
           { name: 'Right Internal Defence Against Straight Attack From Side. Live Side', expertiseLevel: 'None', modes: [MODES.PERFORMING], file: 'yamin-hagana-pnimit-neged-dkira-yashara-meatsad-tsad-hay.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'RIGHT' },
 
-          { name: 'Left Internal Defence Against Straight Attack From Side. Dead Side', expertiseLevel: 'None', modes: [MODES.PERFORMING], file: 'smol-hagana-pnimit-neged-dkira-yashara-meatsad-tsad-met.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'LEFT' },
-          { name: 'Right Internal Defence Against Straight Attack From Side. Dead Side', expertiseLevel: 'None', modes: [MODES.PERFORMING], file: 'yamin-hagana-pnimit-neged-dkira-yashara-meatsad-tsad-met.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'RIGHT' },
+          { name: 'Left Internal Defence Against Straight Attack From Side. Dead Side', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'smol-hagana-pnimit-neged-dkira-yashara-meatsad-tsad-met.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'LEFT' },
+          { name: 'Right Internal Defence Against Straight Attack From Side. Dead Side', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'yamin-hagana-pnimit-neged-dkira-yashara-meatsad-tsad-met.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'RIGHT' },
 
         
           //Knife Threats
 
-          { name: 'Left Hand Knife Threat Blade To Throat.Straight Hand', expertiseLevel: 'None', modes:[MODES.RESPONDING], file: 'smol-iyum-samin-hod-lagugoret-leyad-kir.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'NECK', side: 'LEFT' },
-          { name: 'Right Hand Knife Threat Blade To Right Neck.Straight Hand', expertiseLevel: 'None', modes:[MODES.RESPONDING], file: 'yamin-iyum-sakin-hod-lagugoret-leyad-kir.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
+          { name: 'Left Hand Knife Threat Blade To Throat.Straight Hand', expertiseLevel: 'blue', modes:[MODES.RESPONDING], file: 'smol-iyum-samin-hod-lagugoret-leyad-kir.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'NECK', side: 'LEFT' },
+          { name: 'Right Hand Knife Threat Blade To Right Neck.Straight Hand', expertiseLevel: 'blue', modes:[MODES.RESPONDING], file: 'yamin-iyum-sakin-hod-lagugoret-leyad-kir.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
 
-           { name: 'Left Hand Knife Threat Point To Throat.Straight Hand', expertiseLevel: 'None', modes:[MODES.RESPONDING], file: 'smol-iyum-sakin-lahav-legurgoret-yad-yashara-leyad-akir.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'NECK', side: 'LEFT' },
-          { name: 'Right Hand Knife Threat Point To Right Neck.Straight Hand', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'yamin-iyum-sakin-lahav-legurgoret-yad-yashara-leyad-akir.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
+           { name: 'Left Hand Knife Threat Point To Throat.Straight Hand', expertiseLevel: 'blue', modes:[MODES.RESPONDING], file: 'smol-iyum-sakin-lahav-legurgoret-yad-yashara-leyad-akir.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'NECK', side: 'LEFT' },
+          { name: 'Right Hand Knife Threat Point To Right Neck.Straight Hand', expertiseLevel: 'blue', modes: [MODES.RESPONDING], file: 'yamin-iyum-sakin-lahav-legurgoret-yad-yashara-leyad-akir.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
 
 
-          { name: 'Left Hand Knife Oriental Back Attack', expertiseLevel: 'None', modes:[MODES.RESPONDING], file: 'smol-dkira-mizrahit-mi-ahor.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'BACK', side: 'LEFT' },
-          { name: 'Right Hand Knife Oriental Back Attack', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'yamin-dkira-mizrahit-mi-ahor.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'BACK', side: 'RIGHT' },
+          { name: 'Left Hand Knife Oriental Back Attack', expertiseLevel: 'blue', modes:[MODES.RESPONDING], file: 'smol-dkira-mizrahit-mi-ahor.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'BACK', side: 'LEFT' },
+          { name: 'Right Hand Knife Oriental Back Attack', expertiseLevel: 'blue', modes: [MODES.RESPONDING], file: 'yamin-dkira-mizrahit-mi-ahor.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'BACK', side: 'RIGHT' },
 
          
 
@@ -246,19 +246,19 @@ export class TechniqueManager {
       { name: 'Left Hand Grip', expertiseLevel: 'yellow', modes:[MODES.RESPONDING], file: 'smol-tfisat-yad-mul-yad.wav', category: 'Hand-Grip', priority: 'medium', selected: true, weight: 1, targetLevel: 'CHEST', side: 'LEFT' },
       { name: 'Right Hand Grip', expertiseLevel: 'yellow', modes:[MODES.RESPONDING], file: 'yamin-tfisat-yad-mul-yad.wav', category: 'Hand-Grip', priority: 'medium', selected: true, weight: 1, targetLevel: 'CHEST', side: 'RIGHT' },
     
-          { name: 'Left Release From A Side Neck Grab And Take Down', expertiseLevel: 'None', modes: [MODES.PERFORMING], file: 'smol-shihrur-me-tfisat-tsavar-me-ha-tsad-ve-apala.wav', category: 'Defence', priority: 'medium', selected: true, weight: 1, targetLevel: 'NECK', side: 'LEFT' },
-          { name: 'Right Release From A Side Neck Grab And Take Down', expertiseLevel: 'None', modes: [MODES.PERFORMING], file: 'yamin-shihrur-me-tfisat-tsavar-me-ha-tsad-ve-apala.wav', category: 'Defence', priority: 'medium', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
+          { name: 'Left Release From A Side Neck Grab And Take Down', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'smol-shihrur-me-tfisat-tsavar-me-ha-tsad-ve-apala.wav', category: 'Defence', priority: 'medium', selected: true, weight: 1, targetLevel: 'NECK', side: 'LEFT' },
+          { name: 'Right Release From A Side Neck Grab And Take Down', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'yamin-shihrur-me-tfisat-tsavar-me-ha-tsad-ve-apala.wav', category: 'Defence', priority: 'medium', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
 
           //On the ground
-            { name: 'Laying Both Hands Grip', expertiseLevel: 'None', modes: [MODES.PERFORMING], file: 'shihrur-me-tfisat-yadaim-be-shkiva.wav', category: 'Hand-Grip', priority: 'medium', selected: true, weight: 1, targetLevel: 'CHEST', side: 'RIGHT' },
-            { name: 'Release From Choke on the ground. Straight Arms', expertiseLevel: 'None', modes: [MODES.PERFORMING], file: 'shihrur-me-hanika-beshkiva-yadaim-yasharot.wav', category: 'Choke', priority: 'medium', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
-            { name: 'Choke on the ground. Straight Arms', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'hanika-beshkiva-yadaim yasharot.wav', category: 'Choke', priority: 'medium', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
-            { name: 'Release From Choke on the ground. Bent Arms', expertiseLevel: 'None', modes: [MODES.PERFORMING], file: 'shihrur-me-hanika-be-shkiva-yadaim-kfufot.wav', category: 'Choke', priority: 'medium', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
-            { name: 'Choke on the ground. Bent Arms', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'hanika-be-shkiva-yadaim-kfufot.wav', category: 'Choke', priority: 'medium', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
-            { name: 'Tight Choke on the ground.', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'hanika-tsnuda-be-shkiva.wav', category: 'Choke', priority: 'medium', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
-            { name: 'Release From Tight Choke on the ground.', expertiseLevel: 'None', modes: [MODES.PERFORMING], file: 'shihrur-me-hanika-tsnuda-be-shkiva.wav', category: 'Choke', priority: 'medium', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
-            { name: 'Release From Side Choke on the ground.', expertiseLevel: 'None', modes: [MODES.PERFORMING], file: 'shihrur-me-hanika-me-hatsad-be-shkiva.wav', category: 'Choke', priority: 'medium', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
-            { name: 'Side Choke on the ground.', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'hanika-me-hatsad-be-shkiva.wav', category: 'Choke', priority: 'medium', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
+            { name: 'Laying Both Hands Grip', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'shihrur-me-tfisat-yadaim-be-shkiva.wav', category: 'Hand-Grip', priority: 'medium', selected: true, weight: 1, targetLevel: 'CHEST', side: 'RIGHT' },
+            { name: 'Release From Choke on the ground. Straight Arms', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'shihrur-me-hanika-beshkiva-yadaim-yasharot.wav', category: 'Choke', priority: 'medium', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
+            { name: 'Choke on the ground. Straight Arms', expertiseLevel: 'blue', modes: [MODES.RESPONDING], file: 'hanika-beshkiva-yadaim yasharot.wav', category: 'Choke', priority: 'medium', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
+            { name: 'Release From Choke on the ground. Bent Arms', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'shihrur-me-hanika-be-shkiva-yadaim-kfufot.wav', category: 'Choke', priority: 'medium', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
+            { name: 'Choke on the ground. Bent Arms', expertiseLevel: 'blue', modes: [MODES.RESPONDING], file: 'hanika-be-shkiva-yadaim-kfufot.wav', category: 'Choke', priority: 'medium', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
+            { name: 'Tight Choke on the ground.', expertiseLevel: 'blue', modes: [MODES.RESPONDING], file: 'hanika-tsnuda-be-shkiva.wav', category: 'Choke', priority: 'medium', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
+            { name: 'Release From Tight Choke on the ground.', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'shihrur-me-hanika-tsnuda-be-shkiva.wav', category: 'Choke', priority: 'medium', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
+            { name: 'Release From Side Choke on the ground.', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'shihrur-me-hanika-me-hatsad-be-shkiva.wav', category: 'Choke', priority: 'medium', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
+            { name: 'Side Choke on the ground.', expertiseLevel: 'blue', modes: [MODES.RESPONDING], file: 'hanika-me-hatsad-be-shkiva.wav', category: 'Choke', priority: 'medium', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
 
 
           //Kick Defence

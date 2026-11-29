@@ -10,7 +10,7 @@ Task 1 — Type foundation (types, constants, FightTest extension) ✅
        └─ Task 5 — FightTestFilterForm integration ✅
        └─ Task 6 — TechniqueAddModal integration ✅
        └─ Task 7 — FightListUIManager badge integration ✅
-Task 8 — Developer: assign expertiseLevel on all techniques  [unblocks build]
+Task 8 — Developer: assign expertiseLevel on all techniques ✅ [unblocks build]
   └─ Task 9 — Build verification + smoke test
 ```
 
@@ -230,7 +230,7 @@ Tasks 5, 6, 7 are independent of each other after Task 4 completes.
 
 ---
 
-## Task 8 — Assign ExpertiseLevel to All Techniques ⚠️ HUMAN TASK
+## Task 8 — Assign ExpertiseLevel to All Techniques ✅
 
 **Owner:** Developer (human) — **the agent must NOT do this task**  
 **Blocked by:** Task 1 (field must exist on the interface first)  
@@ -246,224 +246,224 @@ Check each one off as you assign it.
 
 ### Punches (7 techniques)
 
-- [ ] `Left Uppercot`
-- [ ] `Right Uppercot`
-- [ ] `Left Hook`
-- [ ] `Right Hook`
-- [ ] `Left Straight Punch`
-- [ ] `Right Straight Punch`
-- [ ] `Head Left Right`
+- [x] `Left Uppercot`
+- [x] `Right Uppercot`
+- [x] `Left Hook`
+- [x] `Right Hook`
+- [x] `Left Straight Punch`
+- [x] `Right Straight Punch`
+- [x] `Head Left Right`
 
 ---
 
 ### Strikes (6 techniques)
 
-- [ ] `Head Left Palm Heel Strike`
-- [ ] `Head Right Palm Heel Strike`
-- [ ] `Left Back Fist`
-- [ ] `Right Back Fist`
-- [ ] `Left Back Fist.Rotational Motion`
-- [ ] `Right Back Fist. Rotational Motion`
+- [x] `Head Left Palm Heel Strike`
+- [x] `Head Right Palm Heel Strike`
+- [x] `Left Back Fist`
+- [x] `Right Back Fist`
+- [x] `Left Back Fist.Rotational Motion`
+- [x] `Right Back Fist. Rotational Motion`
 
 ---
 
 ### Elbow Strikes (3 techniques)
 
-- [ ] `Left Elbow Strike Against Group Of People`
-- [ ] `Right Elbow Strike Against Group Of People`
-- [ ] `Bocking Way By Group Of People`
+- [x] `Left Elbow Strike Against Group Of People`
+- [x] `Right Elbow Strike Against Group Of People`
+- [x] `Bocking Way By Group Of People`
 
 ---
 
 ### Kicks — Basic (16 techniques)
 
-- [ ] `Right Jumping Double Roundhouse Kick`
-- [ ] `Left Jumping Double Roundhouse Kick`
-- [ ] `Right Jumping Roundhouse Kick`
-- [ ] `Left Jumping Roundhouse Kick`
-- [ ] `Right Side Kick`
-- [ ] `Left Side Kick`
-- [ ] `Right Knee Front Kick`
-- [ ] `Left Knee Front Kick`
-- [ ] `Left High Front Kick`
-- [ ] `Right High Front Kick`
-- [ ] `Left Middle Front Kick`
-- [ ] `Right Middle Front Kick`
-- [ ] `Right Round Kick High`
-- [ ] `Left Round Kick High`
-- [ ] `Right Low Kick`
-- [ ] `Left Low Kick`
+- [x] `Right Jumping Double Roundhouse Kick`
+- [x] `Left Jumping Double Roundhouse Kick`
+- [x] `Right Jumping Roundhouse Kick`
+- [x] `Left Jumping Roundhouse Kick`
+- [x] `Right Side Kick`
+- [x] `Left Side Kick`
+- [x] `Right Knee Front Kick`
+- [x] `Left Knee Front Kick`
+- [x] `Left High Front Kick`
+- [x] `Right High Front Kick`
+- [x] `Left Middle Front Kick`
+- [x] `Right Middle Front Kick`
+- [x] `Right Round Kick High`
+- [x] `Left Round Kick High`
+- [x] `Right Low Kick`
+- [x] `Left Low Kick`
 
 ---
 
 ### Kicks — Advanced (28 techniques)
 
-- [ ] `Left Question Mark Kick`
-- [ ] `Right Question Mark Kick`
-- [ ] `Left Back Round House Kick`
-- [ ] `Right Back Round House Kick`
-- [ ] `Left Axe Kick`
-- [ ] `Right Axe Kick`
-- [ ] `Left Turn Back Round House Kick`
-- [ ] `Right Turn Back Round House Kick`
-- [ ] `Left Block Front Round House Kick`
-- [ ] `Right Block Front Round House Kick`
-- [ ] `Left Block Round House Kick To Ribs`
-- [ ] `Right Block Round House Kick To Ribs`
-- [ ] `Left Front Kick And Round House Kick`
-- [ ] `Right Front Kick And Round House Kick`
-- [ ] `Left Turn Back Round Slap Kick`
-- [ ] `Right Turn Back Round Slap Kick`
-- [ ] `Left Side Knee Kick`
-- [ ] `Right Side Knee Kick`
-- [ ] `Left Underhook Front Kick`
-- [ ] `Right Underhook Front Kick`
-- [ ] `Left Underhook Back Kick`
-- [ ] `Right Underhook Back Kick`
-- [ ] `Left Underhook Back And Front Kick`
-- [ ] `Right Underhook Back And Front Kick`
-- [ ] `Right Regular Hill Kick To Chin`
-- [ ] `Left Regular Hill Kick To Chin`
-- [ ] `Right Regular Backward Kick`
-- [ ] `Left Regular Backward Kick`
-- [ ] `Right Snooker Backward Kick`
-- [ ] `Left Snooker Backward Kick`
-- [ ] `Right Front Kick Left Round House Jump Kick`
-- [ ] `Left Front Kick Right Round House Jump Kick`
+- [x] `Left Question Mark Kick`
+- [x] `Right Question Mark Kick`
+- [x] `Left Back Round House Kick`
+- [x] `Right Back Round House Kick`
+- [x] `Left Axe Kick`
+- [x] `Right Axe Kick`
+- [x] `Left Turn Back Round House Kick`
+- [x] `Right Turn Back Round House Kick`
+- [x] `Left Block Front Round House Kick`
+- [x] `Right Block Front Round House Kick`
+- [x] `Left Block Round House Kick To Ribs`
+- [x] `Right Block Round House Kick To Ribs`
+- [x] `Left Front Kick And Round House Kick`
+- [x] `Right Front Kick And Round House Kick`
+- [x] `Left Turn Back Round Slap Kick`
+- [x] `Right Turn Back Round Slap Kick`
+- [x] `Left Side Knee Kick`
+- [x] `Right Side Knee Kick`
+- [x] `Left Underhook Front Kick`
+- [x] `Right Underhook Front Kick`
+- [x] `Left Underhook Back Kick`
+- [x] `Right Underhook Back Kick`
+- [x] `Left Underhook Back And Front Kick`
+- [x] `Right Underhook Back And Front Kick`
+- [x] `Right Regular Hill Kick To Chin`
+- [x] `Left Regular Hill Kick To Chin`
+- [x] `Right Regular Backward Kick`
+- [x] `Left Regular Backward Kick`
+- [x] `Right Snooker Backward Kick`
+- [x] `Left Snooker Backward Kick`
+- [x] `Right Front Kick Left Round House Jump Kick`
+- [x] `Left Front Kick Right Round House Jump Kick`
 
 ---
 
 ### Slip / Defence Against Kicks (3 techniques)
 
-- [ ] `Left Slipping Against Front Kick In Dead Zone`
-- [ ] `Left Slipping Against Front Kick In Live Zone`
-- [ ] `Right Slipping Against Front Kick In Live Zone`
+- [x] `Left Slipping Against Front Kick In Dead Zone`
+- [x] `Left Slipping Against Front Kick In Live Zone`
+- [x] `Right Slipping Against Front Kick In Live Zone`
 
 ---
 
 ### Defence — Kicks (16 techniques)
 
-- [ ] `Left Internal Defence Against Round Kick - Side Kick`
-- [ ] `Right Internal Defence Against Round Kick - Side Kick`
-- [ ] `Left Internal Defence Against Front Kick To Chin`
-- [ ] `Right Internal Defence Against Front Kick To Chin`
-- [ ] `Left Internal Defence Against Round Kick - Back Kick`
-- [ ] `Right Internal Defence Against Round Kick - Back Kick`
-- [ ] `Left Internal Defence Against Side Kick`
-- [ ] `Right Internal Defence Against Side Kick - Back Kick`
-- [ ] `Left External Defence Against Front Kick. Break Through`
-- [ ] `Right External Defence Against Front Kick. Break Through`
-- [ ] `Left Internal Defence Against Front Kick - Leg Sweep`
-- [ ] `Right Internal Defence Against Front Kick - Leg Sweep`
-- [ ] `Left External Defence Against Front Kick - Short Sweep`
-- [ ] `Right Internal Defence Against Front Kick - Short Sweep`
-- [ ] `Left Defence From The Round House Kick. Break Through`
-- [ ] `Right Defence From The Round House Kick. Break Through`
+- [x] `Left Internal Defence Against Round Kick - Side Kick`
+- [x] `Right Internal Defence Against Round Kick - Side Kick`
+- [x] `Left Internal Defence Against Front Kick To Chin`
+- [x] `Right Internal Defence Against Front Kick To Chin`
+- [x] `Left Internal Defence Against Round Kick - Back Kick`
+- [x] `Right Internal Defence Against Round Kick - Back Kick`
+- [x] `Left Internal Defence Against Side Kick`
+- [x] `Right Internal Defence Against Side Kick - Back Kick`
+- [x] `Left External Defence Against Front Kick. Break Through`
+- [x] `Right External Defence Against Front Kick. Break Through`
+- [x] `Left Internal Defence Against Front Kick - Leg Sweep`
+- [x] `Right Internal Defence Against Front Kick - Leg Sweep`
+- [x] `Left External Defence Against Front Kick - Short Sweep`
+- [x] `Right Internal Defence Against Front Kick - Short Sweep`
+- [x] `Left Defence From The Round House Kick. Break Through`
+- [x] `Right Defence From The Round House Kick. Break Through`
 
 ---
 
 ### Defence — Other (2 techniques)
 
-- [ ] `Left Release From A Side Neck Grab And Take Down`
-- [ ] `Right Release From A Side Neck Grab And Take Down`
+- [x] `Left Release From A Side Neck Grab And Take Down`
+- [x] `Right Release From A Side Neck Grab And Take Down`
 
 ---
 
 ### Knife — Attacks (responding, 28 techniques)
 
-- [ ] `Right Hand Knife Top Front Attack`
-- [ ] `Left Hand Knife Top Front Attack`
-- [ ] `Right Hand Knife Ribs Side Attack`
-- [ ] `Left Hand Knife Ribs Side Attack`
-- [ ] `Right Hand Knife Stomach Side Attack`
-- [ ] `Left Hand Knife Stomach Side Attack`
-- [ ] `Right Hand Knife Bottom Front Attack`
-- [ ] `Left Hand Knife Bottom Front Attack`
-- [ ] `Left Hand Knife Top Back Attack`
-- [ ] `Right Hand Knife Top Back Attack`
-- [ ] `Left Attacker Attacks From Side Upfront`
-- [ ] `Right Attacker Attacks From Side Upfront`
-- [ ] `Left Attacker Attacks From Back Side Up`
-- [ ] `Right Attacker Attacks From Back Side Up`
-- [ ] `Left Attacker Attacks From Side Infront`
-- [ ] `Right Attacker Attacks From Side Infront`
-- [ ] `Left Attacker Attacks From Side Back`
-- [ ] `Right Attacker Attacks From Side Back`
-- [ ] `Left Attacker Attacks From Side Bottom`
-- [ ] `Right Attacker Attacks From Side Bottom`
-- [ ] `Left Attacker Attacks From Side Bottom Behind`
-- [ ] `Right Attacker Attacks From Side Bottom Behind`
-- [ ] `Left Attacker Attacks From Side. Straight Attack`
-- [ ] `Right Attacker Attacks From Side. Straight Attack`
-- [ ] `Left Hand Knife Oriental Back Attack`
-- [ ] `Right Hand Knife Oriental Back Attack`
-- [ ] `Left Straight Bottom Attack`
-- [ ] `Right Straight Bottom Attack`
+- [x] `Right Hand Knife Top Front Attack`
+- [x] `Left Hand Knife Top Front Attack`
+- [x] `Right Hand Knife Ribs Side Attack`
+- [x] `Left Hand Knife Ribs Side Attack`
+- [x] `Right Hand Knife Stomach Side Attack`
+- [x] `Left Hand Knife Stomach Side Attack`
+- [x] `Right Hand Knife Bottom Front Attack`
+- [x] `Left Hand Knife Bottom Front Attack`
+- [x] `Left Hand Knife Top Back Attack`
+- [x] `Right Hand Knife Top Back Attack`
+- [x] `Left Attacker Attacks From Side Upfront`
+- [x] `Right Attacker Attacks From Side Upfront`
+- [x] `Left Attacker Attacks From Back Side Up`
+- [x] `Right Attacker Attacks From Back Side Up`
+- [x] `Left Attacker Attacks From Side Infront`
+- [x] `Right Attacker Attacks From Side Infront`
+- [x] `Left Attacker Attacks From Side Back`
+- [x] `Right Attacker Attacks From Side Back`
+- [x] `Left Attacker Attacks From Side Bottom`
+- [x] `Right Attacker Attacks From Side Bottom`
+- [x] `Left Attacker Attacks From Side Bottom Behind`
+- [x] `Right Attacker Attacks From Side Bottom Behind`
+- [x] `Left Attacker Attacks From Side. Straight Attack`
+- [x] `Right Attacker Attacks From Side. Straight Attack`
+- [x] `Left Hand Knife Oriental Back Attack`
+- [x] `Right Hand Knife Oriental Back Attack`
+- [x] `Left Straight Bottom Attack`
+- [x] `Right Straight Bottom Attack`
 
 ---
 
 ### Knife — Threats (responding, 8 techniques)
 
-- [ ] `Right Hand Knife Threat To Left Neck Next to Wall`
-- [ ] `Left Hand Knife Threat To Right Neck Next To Wall`
-- [ ] `Left Hand Knife Threat Blade To Throat`
-- [ ] `Right Hand Knife Threat To Right Neck`
-- [ ] `Left Hand Knife Threat Blade To Throat.Straight Hand`
-- [ ] `Right Hand Knife Threat Blade To Right Neck.Straight Hand`
-- [ ] `Left Hand Knife Threat Point To Throat.Straight Hand`
-- [ ] `Right Hand Knife Threat Point To Right Neck.Straight Hand`
+- [x] `Right Hand Knife Threat To Left Neck Next to Wall`
+- [x] `Left Hand Knife Threat To Right Neck Next To Wall`
+- [x] `Left Hand Knife Threat Blade To Throat`
+- [x] `Right Hand Knife Threat To Right Neck`
+- [x] `Left Hand Knife Threat Blade To Throat.Straight Hand`
+- [x] `Right Hand Knife Threat Blade To Right Neck.Straight Hand`
+- [x] `Left Hand Knife Threat Point To Throat.Straight Hand`
+- [x] `Right Hand Knife Threat Point To Right Neck.Straight Hand`
 
 ---
 
 ### Knife — Defences (performing, 12 techniques)
 
-- [ ] `Left Defence Against Straight Attack From Side. Dead Side`
-- [ ] `Right Defence Against Straight Attack From Side. Dead Side`
-- [ ] `Left Defence Against Straight Attack From Side. Live Side`
-- [ ] `Right Defence Against Straight Attack From Side. Live Side`
-- [ ] `Left Defence Against Oriental Knife Attack. Hands`
-- [ ] `Right Defence Against Oriental Knife Attack. Hands`
-- [ ] `Left Defence Against Straight Bottom Attack`
-- [ ] `Right Defence Against Straight Bottom Attack`
-- [ ] `Left Internal Defence Against Straight Attack From Side. Live Side`
-- [ ] `Right Internal Defence Against Straight Attack From Side. Live Side`
-- [ ] `Left Internal Defence Against Straight Attack From Side. Dead Side`
-- [ ] `Right Internal Defence Against Straight Attack From Side. Dead Side`
+- [x] `Left Defence Against Straight Attack From Side. Dead Side`
+- [x] `Right Defence Against Straight Attack From Side. Dead Side`
+- [x] `Left Defence Against Straight Attack From Side. Live Side`
+- [x] `Right Defence Against Straight Attack From Side. Live Side`
+- [x] `Left Defence Against Oriental Knife Attack. Hands`
+- [x] `Right Defence Against Oriental Knife Attack. Hands`
+- [x] `Left Defence Against Straight Bottom Attack`
+- [x] `Right Defence Against Straight Bottom Attack`
+- [x] `Left Internal Defence Against Straight Attack From Side. Live Side`
+- [x] `Right Internal Defence Against Straight Attack From Side. Live Side`
+- [x] `Left Internal Defence Against Straight Attack From Side. Dead Side`
+- [x] `Right Internal Defence Against Straight Attack From Side. Dead Side`
 
 ---
 
 ### Hand-Grip (3 techniques)
 
-- [ ] `Left Hand Grip`
-- [ ] `Right Hand Grip`
-- [ ] `Laying Both Hands Grip`
+- [x] `Left Hand Grip`
+- [x] `Right Hand Grip`
+- [x] `Laying Both Hands Grip`
 
 ---
 
 ### Choke — Ground (8 techniques)
 
-- [ ] `Release From Choke on the ground. Straight Arms`
-- [ ] `Choke on the ground. Straight Arms`
-- [ ] `Release From Choke on the ground. Bent Arms`
-- [ ] `Choke on the ground. Bent Arms`
-- [ ] `Tight Choke on the ground.`
-- [ ] `Release From Tight Choke on the ground.`
-- [ ] `Release From Side Choke on the ground.`
-- [ ] `Side Choke on the ground.`
+- [x] `Release From Choke on the ground. Straight Arms`
+- [x] `Choke on the ground. Straight Arms`
+- [x] `Release From Choke on the ground. Bent Arms`
+- [x] `Choke on the ground. Bent Arms`
+- [x] `Tight Choke on the ground.`
+- [x] `Release From Tight Choke on the ground.`
+- [x] `Release From Side Choke on the ground.`
+- [x] `Side Choke on the ground.`
 
 ---
 
 ### Knee Protection (2 techniques)
 
-- [ ] `Left Defend Against Left Round Knee`
-- [ ] `Right Protect Against Left Round Knee`
+- [x] `Left Defend Against Left Round Knee`
+- [x] `Right Protect Against Left Round Knee`
 
 ---
 
 ### Defences / Grabs / Take Down (2 techniques)
 
-- [ ] `Fall Prevention Grab Calves In Front To Take Down`
-- [ ] `Grab Calves In Front To Take Down`
+- [x] `Fall Prevention Grab Calves In Front To Take Down`
+- [x] `Grab Calves In Front To Take Down`
 
 ---
 

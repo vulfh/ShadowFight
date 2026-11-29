@@ -195,8 +195,8 @@ export class TechniqueManager {
           { name: 'Right Attacker Attacks From Side  Bottom Behind', expertiseLevel: 'green', modes: [MODES.RESPONDING], file: 'yamin-tokef-me-ha-tsad-tkifat-sakin-meahor-me-lemata.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'RIGHT' },
 
 
-          { name: 'Left Attacker Attacks From Side. Straight Attack', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'smol-tkifa-mehtsad-dkira-yashara.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'LEFT' },
-          { name: 'Right Attacker Attacks From Side. Straight Attack', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'yamin-tkifa-mehtsad-dkira-yashara.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'RIGHT' },
+          { name: 'Left Attacker Attacks From Side. Straight Attack', expertiseLevel: 'blue', modes: [MODES.RESPONDING], file: 'smol-tkifa-mehtsad-dkira-yashara.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'LEFT' },
+          { name: 'Right Attacker Attacks From Side. Straight Attack', expertiseLevel: 'blue', modes: [MODES.RESPONDING], file: 'yamin-tkifa-mehtsad-dkira-yashara.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'RIGHT' },
 
 
           { name: 'Right Hand Knife Threat To Left Neck Next to Wall', expertiseLevel: 'blue', modes:[MODES.RESPONDING], file: 'smol-iyum-sakin-leorek-smol-leyad-kir.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
@@ -205,21 +205,21 @@ export class TechniqueManager {
           { name: 'Left Hand Knife Threat Blade To Throat', expertiseLevel: 'blue', modes:[MODES.RESPONDING], file: 'smol-iyum-sakin-lahav-legurgoret-yad-kfufa-leyad-akir.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'NECK', side: 'LEFT' },
           { name: 'Right Hand Knife Threat To Right Neck', expertiseLevel: 'blue', modes:[MODES.RESPONDING], file: 'yamin-iyum-sakin-lahav-legurgoret-yad-kfufa-leyad-akir.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
 
-          { name: 'Left Defence Against Straight Attack From Side. Dead Side', expertiseLevel: 'None', modes: [MODES.PERFORMING], file: 'smol-hagan-neged-dkira-yashara-mehatsad-tsad-met.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'LEFT' },
-          { name: 'Right Defence Against Straight Attack From Side. Dead Side', expertiseLevel: 'None', modes: [MODES.PERFORMING], file: 'yamin-hagan-neged-dkira-yashara-mehatsad-tsad-met.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'RIGHT' },
+          { name: 'Left Defence Against Straight Attack From Side. Dead Side', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'smol-hagan-neged-dkira-yashara-mehatsad-tsad-met.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'LEFT' },
+          { name: 'Right Defence Against Straight Attack From Side. Dead Side', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'yamin-hagan-neged-dkira-yashara-mehatsad-tsad-met.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'RIGHT' },
 
-          { name: 'Left Defence Against Straight Attack From Side. Live Side', expertiseLevel: 'None', modes: [MODES.PERFORMING], file: 'smol-hagan-neged-dkira-yashara-mehatsad-tsad-hay.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'LEFT' },
-          { name: 'Right Defence Against Straight Attack From Side. Live Side', expertiseLevel: 'None', modes: [MODES.PERFORMING], file: 'yamin-hagan-neged-dkira-yashara-mehatsad-tsad-hay.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'RIGHT' },
+          { name: 'Left Defence Against Straight Attack From Side. Live Side', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'smol-hagan-neged-dkira-yashara-mehatsad-tsad-hay.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'LEFT' },
+          { name: 'Right Defence Against Straight Attack From Side. Live Side', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'yamin-hagan-neged-dkira-yashara-mehatsad-tsad-hay.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'RIGHT' },
 
 
           { name: 'Left Defence Against Oriental Knife Attack. Hands', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'smol-hagana-neged-dkira-mizrahit-yad.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'LEFT' },
           { name: 'Right Defence Against Oriental Knife Attack. Hands', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'yamin-hagana-neged-dkira-mizrahit-yad.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'RIGHT' },
 
-          { name: 'Left Defence Against Straight Bottom Attack', expertiseLevel: 'None', modes: [MODES.PERFORMING], file: 'smol-hagan-neged-dkira-yashara-nemuha.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'LEFT' },
-          { name: 'Right Defence Against Straight Bottom Attack', expertiseLevel: 'None', modes: [MODES.PERFORMING], file: 'yamin-hagan-neged-dkira-yashara-nemuha.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'RIGHT' },
+          { name: 'Left Defence Against Straight Bottom Attack', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'smol-hagan-neged-dkira-yashara-nemuha.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'LEFT' },
+          { name: 'Right Defence Against Straight Bottom Attack', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'yamin-hagan-neged-dkira-yashara-nemuha.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'RIGHT' },
 
-          { name: 'Left Internal Defence Against Straight Attack From Side. Live Side', expertiseLevel: 'None', modes: [MODES.PERFORMING], file: 'smol-hagana-pnimit-neged-dkira-yashara-meatsad-tsad-hay.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'LEFT' },
-          { name: 'Right Internal Defence Against Straight Attack From Side. Live Side', expertiseLevel: 'None', modes: [MODES.PERFORMING], file: 'yamin-hagana-pnimit-neged-dkira-yashara-meatsad-tsad-hay.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'RIGHT' },
+          { name: 'Left Internal Defence Against Straight Attack From Side. Live Side', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'smol-hagana-pnimit-neged-dkira-yashara-meatsad-tsad-hay.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'LEFT' },
+          { name: 'Right Internal Defence Against Straight Attack From Side. Live Side', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'yamin-hagana-pnimit-neged-dkira-yashara-meatsad-tsad-hay.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'RIGHT' },
 
           { name: 'Left Internal Defence Against Straight Attack From Side. Dead Side', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'smol-hagana-pnimit-neged-dkira-yashara-meatsad-tsad-met.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'LEFT' },
           { name: 'Right Internal Defence Against Straight Attack From Side. Dead Side', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'yamin-hagana-pnimit-neged-dkira-yashara-meatsad-tsad-met.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'RIGHT' },
@@ -239,8 +239,8 @@ export class TechniqueManager {
 
          
 
-          { name: 'Left Straight Bottom Attack', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'smol-dkira-yashara-nemuha.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'LEFT' },
-          { name: 'Right Straight Bottom Attack', expertiseLevel: 'None', modes: [MODES.RESPONDING], file: 'yamin-dkira-yashara-nemuha.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'RIGHT' },
+          { name: 'Left Straight Bottom Attack', expertiseLevel: 'blue', modes: [MODES.RESPONDING], file: 'smol-dkira-yashara-nemuha.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'LEFT' },
+          { name: 'Right Straight Bottom Attack', expertiseLevel: 'blue', modes: [MODES.RESPONDING], file: 'yamin-dkira-yashara-nemuha.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'STOMACH', side: 'RIGHT' },
 
           // Hand-Grip
       { name: 'Left Hand Grip', expertiseLevel: 'yellow', modes:[MODES.RESPONDING], file: 'smol-tfisat-yad-mul-yad.wav', category: 'Hand-Grip', priority: 'medium', selected: true, weight: 1, targetLevel: 'CHEST', side: 'LEFT' },

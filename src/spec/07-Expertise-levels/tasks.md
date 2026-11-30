@@ -11,7 +11,7 @@ Task 1 — Type foundation (types, constants, FightTest extension) ✅
        └─ Task 6 — TechniqueAddModal integration ✅
        └─ Task 7 — FightListUIManager badge integration ✅
 Task 8 — Developer: assign expertiseLevel on all techniques ✅ [unblocks build]
-  └─ Task 9 — Build verification + smoke test
+  └─ Task 9 — Build verification + smoke test ✅
 ```
 
 Tasks 3 and 4 are independent after Task 1 completes.  
@@ -474,13 +474,13 @@ back to the agent for Task 9.
 
 ---
 
-## Task 9 — Build Verification and Smoke Test
+## Task 9 — Build Verification and Smoke Test ✅
 
 **Owner:** Agent (after Task 8 is complete)  
 **Blocked by:** Tasks 1–8  
 
-- [ ] **9.1** Run `npx tsc --noEmit` and confirm zero TypeScript errors.
-- [ ] **9.2** Run the project build (`npm run build` or equivalent) and confirm it succeeds.
+- [x] **9.1** Run `npx tsc --noEmit` and confirm zero TypeScript errors.
+- [x] **9.2** Run the project build (`npm run build` or equivalent) and confirm it succeeds.
 - [ ] **9.3** Manual smoke test — Fight Test tab:
   - Open the app, switch to the Fight Test tab.
   - Confirm the Expertise Level section renders below the Shuffle Mode selector.

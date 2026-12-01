@@ -118,6 +118,8 @@ export function buildExpertiseLevelFilterControl(
   onChange: (values: ExpertiseLevelFilterValues) => void,
 ): ExpertiseLevelFilterControl {
 
+  const ns = `el-${++_instanceCounter}`
+
   // ── Root wrapper ──────────────────────────────────────────────────────────
   const wrapper = document.createElement('div')
   wrapper.className = 'mb-3'
@@ -126,7 +128,7 @@ export function buildExpertiseLevelFilterControl(
   const label = document.createElement('label')
   label.className = 'form-label fw-semibold'
   label.innerHTML =
-    'Expertise Level <small class="text-muted fw-normal">(none = any)</small>'
+    'Expertise Level <small class="text-muted fw-normal">(any = all)</small>'
   wrapper.appendChild(label)
 
   // ── Level selector btn-group ──────────────────────────────────────────────
@@ -136,19 +138,19 @@ export function buildExpertiseLevelFilterControl(
   levelGroup.className = 'btn-group d-flex flex-wrap gap-1 mb-2'
 
   // "Any" radio (empty value → null)
-  _addRadio(levelGroup, 'el-level', 'el-level-any', '', 'Any', true)
+  _addRadio(levelGroup, `${ns}-level`, `${ns}-level-any`, '', 'Any', true)
 
   // One radio per level, derived from the constant array (Req 10.1)
   EXPERTISE_LEVELS.forEach(level => {
     const displayLabel = level.replace(/-/g, ' ').replace(/^\w/, c => c.toUpperCase())
-    _addRadio(levelGroup, 'el-level', `el-level-${level}`, level, displayLabel, false)
+    _addRadio(levelGroup, `${ns}-level`, `${ns}-level-${level}`, level, displayLabel, false)
   })
 
   wrapper.appendChild(levelGroup)
 
   // ── Mode toggle btn-group ─────────────────────────────────────────────────
   const modeGroupWrapper = document.createElement('div')
-  modeGroupWrapper.id = 'el-mode-group'
+  modeGroupWrapper.id = `${ns}-mode-group`
 
   const modeGroupLabel = document.createElement('div')
   modeGroupLabel.className = 'form-label fw-semibold mb-1'
@@ -160,8 +162,8 @@ export function buildExpertiseLevelFilterControl(
   modeGroup.setAttribute('aria-label', 'Expertise level filter mode')
   modeGroup.className = 'btn-group d-flex flex-wrap gap-1'
 
-  const upToInput = _addRadio(modeGroup, 'el-mode', 'el-mode-cumulative', 'cumulative', 'Up to', true)
-  const strictInput = _addRadio(modeGroup, 'el-mode', 'el-mode-strict', 'strict', 'Strict', false)
+  const upToInput = _addRadio(modeGroup, `${ns}-mode`, `${ns}-mode-cumulative`, 'cumulative', 'Up to', true)
+  const strictInput = _addRadio(modeGroup, `${ns}-mode`, `${ns}-mode-strict`, 'strict', 'Strict', false)
 
   modeGroupWrapper.appendChild(modeGroup)
   wrapper.appendChild(modeGroupWrapper)
@@ -264,6 +266,12 @@ function _checkRadioByValue(group: HTMLElement, value: string): void {
 }
 
 // ---------------------------------------------------------------------------
+// Instance counter — ensures unique DOM ids per control instance
+// ---------------------------------------------------------------------------
+
+let _instanceCounter = 0
+
+// ---------------------------------------------------------------------------
 // Multi-select control factory
 // ---------------------------------------------------------------------------
 
@@ -284,6 +292,8 @@ export function buildExpertiseLevelMultiFilterControl(
   onChange: (values: ExpertiseLevelMultiFilterValues) => void,
 ): ExpertiseLevelMultiFilterControl {
 
+  const ns = `el-multi-${++_instanceCounter}`
+
   // ── Root wrapper ──────────────────────────────────────────────────────────
   const wrapper = document.createElement('div')
   wrapper.className = 'mb-3'
@@ -292,7 +302,7 @@ export function buildExpertiseLevelMultiFilterControl(
   const label = document.createElement('label')
   label.className = 'form-label fw-semibold'
   label.innerHTML =
-    'Expertise Level <small class="text-muted fw-normal">(none = any)</small>'
+    'Expertise Level <small class="text-muted fw-normal">(any = all)</small>'
   wrapper.appendChild(label)
 
   // ── Button group ──────────────────────────────────────────────────────────
@@ -314,7 +324,7 @@ export function buildExpertiseLevelMultiFilterControl(
   const checkboxInputs: HTMLInputElement[] = []
 
   EXPERTISE_LEVELS.forEach(level => {
-    const id = `el-multi-${level}`
+    const id = `${ns}-${level}`
     const displayLabel = level.replace(/-/g, ' ').replace(/^\w/, c => c.toUpperCase())
 
     const input = document.createElement('input')

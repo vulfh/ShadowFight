@@ -1,11 +1,11 @@
 /**
- * Task 2 — TDD tests for FightTestService expertise-level additions.
+ * FightTestService expertise-level tests (updated for multi-select shape).
  *
  * Covers:
- *   2.1 — DEFAULT includes expertiseLevel: null, expertiseLevelMode: 'cumulative'
- *   2.2 — read() validation: invalid expertiseLevel → null, invalid mode → 'cumulative'
- *         read() happy-path: valid values are preserved as-is
- *   Req 5.1–5.5, Req 8.2–8.3
+ *   - DEFAULT includes expertiseLevels: []
+ *   - read() validation: invalid values in the array are stripped; missing
+ *     field defaults to []
+ *   - round-trip: values survive write → read
  */
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest'
 import { FightTestService } from '../services/FightTestService'
@@ -26,8 +26,7 @@ function makeValidFightTest(overrides: Partial<FightTest> = {}): FightTest {
     categories: [],
     side: null,
     shuffleMode: 'Random',
-    expertiseLevel: null,
-    expertiseLevelMode: 'cumulative',
+    expertiseLevels: [],
     ...overrides,
   }
 }
@@ -37,109 +36,60 @@ function storeRaw(obj: object): void {
 }
 
 // ---------------------------------------------------------------------------
-// 2.1 — DEFAULT fields
+// DEFAULT fields
 // ---------------------------------------------------------------------------
 
-describe('FightTestService DEFAULT — expertise-level fields (Task 2.1)', () => {
-  it('DEFAULT.expertiseLevel is null', () => {
-    expect(FightTestService.DEFAULT.expertiseLevel).toBeNull()
-  })
-
-  it('DEFAULT.expertiseLevelMode is "cumulative"', () => {
-    expect(FightTestService.DEFAULT.expertiseLevelMode).toBe('cumulative')
+describe('FightTestService DEFAULT — expertiseLevels field', () => {
+  it('DEFAULT.expertiseLevels is an empty array', () => {
+    expect(FightTestService.DEFAULT.expertiseLevels).toEqual([])
   })
 })
 
 // ---------------------------------------------------------------------------
-// 2.2 — read() validation
+// read() validation
 // ---------------------------------------------------------------------------
 
-describe('FightTestService read() — expertise-level validation (Task 2.2)', () => {
+describe('FightTestService read() — expertiseLevels validation', () => {
   beforeEach(() => localStorage.clear())
   afterEach(() => vi.restoreAllMocks())
 
-  // ---------- expertiseLevel validation ----------
-
-  it('preserves null expertiseLevel when stored value is null', () => {
-    storeRaw(makeValidFightTest({ expertiseLevel: null }))
-    expect(FightTestService.read().expertiseLevel).toBeNull()
+  it('preserves [] when stored value is []', () => {
+    storeRaw(makeValidFightTest({ expertiseLevels: [] }))
+    expect(FightTestService.read().expertiseLevels).toEqual([])
   })
 
-  it.each(EXPERTISE_LEVELS)('preserves valid expertiseLevel "%s"', (level) => {
-    storeRaw(makeValidFightTest({ expertiseLevel: level }))
-    expect(FightTestService.read().expertiseLevel).toBe(level)
+  it.each(EXPERTISE_LEVELS)('preserves single valid level ["%s"]', (level) => {
+    storeRaw(makeValidFightTest({ expertiseLevels: [level] }))
+    expect(FightTestService.read().expertiseLevels).toEqual([level])
   })
 
-  it('replaces unrecognised expertiseLevel with null', () => {
-    storeRaw(makeValidFightTest({ expertiseLevel: 'purple' as never }))
-    expect(FightTestService.read().expertiseLevel).toBeNull()
+  it('preserves multiple valid levels', () => {
+    storeRaw(makeValidFightTest({ expertiseLevels: ['green', 'blue'] }))
+    expect(FightTestService.read().expertiseLevels).toEqual(['green', 'blue'])
   })
 
-  it('replaces empty-string expertiseLevel with null', () => {
-    storeRaw(makeValidFightTest({ expertiseLevel: '' as never }))
-    expect(FightTestService.read().expertiseLevel).toBeNull()
+  it('strips unrecognised values from the array', () => {
+    storeRaw(makeValidFightTest({ expertiseLevels: ['green', 'purple' as never, 'blue'] }))
+    expect(FightTestService.read().expertiseLevels).toEqual(['green', 'blue'])
   })
 
-  it('replaces numeric expertiseLevel with null', () => {
-    storeRaw(makeValidFightTest({ expertiseLevel: 3 as never }))
-    expect(FightTestService.read().expertiseLevel).toBeNull()
-  })
-
-  // ---------- expertiseLevelMode validation ----------
-
-  it('preserves "strict" expertiseLevelMode', () => {
-    storeRaw(makeValidFightTest({ expertiseLevelMode: 'strict' }))
-    expect(FightTestService.read().expertiseLevelMode).toBe('strict')
-  })
-
-  it('preserves "cumulative" expertiseLevelMode', () => {
-    storeRaw(makeValidFightTest({ expertiseLevelMode: 'cumulative' }))
-    expect(FightTestService.read().expertiseLevelMode).toBe('cumulative')
-  })
-
-  it('replaces unrecognised expertiseLevelMode with "cumulative"', () => {
-    storeRaw(makeValidFightTest({ expertiseLevelMode: 'fuzzy' as never }))
-    expect(FightTestService.read().expertiseLevelMode).toBe('cumulative')
-  })
-
-  it('replaces empty-string expertiseLevelMode with "cumulative"', () => {
-    storeRaw(makeValidFightTest({ expertiseLevelMode: '' as never }))
-    expect(FightTestService.read().expertiseLevelMode).toBe('cumulative')
-  })
-
-  it('replaces numeric expertiseLevelMode with "cumulative"', () => {
-    storeRaw(makeValidFightTest({ expertiseLevelMode: 1 as never }))
-    expect(FightTestService.read().expertiseLevelMode).toBe('cumulative')
-  })
-
-  // ---------- absence of new fields in stored object ----------
-
-  it('defaults expertiseLevel to null when field absent from stored object', () => {
-    const withoutNew = {
-      id: 'adhoc', name: 'Adhoc', mode: null,
-      targetLevels: [], categories: [], side: null, shuffleMode: 'Random',
-      // no expertiseLevel, no expertiseLevelMode
-    }
-    storeRaw(withoutNew)
-    expect(FightTestService.read().expertiseLevel).toBeNull()
-  })
-
-  it('defaults expertiseLevelMode to "cumulative" when field absent from stored object', () => {
+  it('defaults expertiseLevels to [] when field is absent from stored object', () => {
     const withoutNew = {
       id: 'adhoc', name: 'Adhoc', mode: null,
       targetLevels: [], categories: [], side: null, shuffleMode: 'Random',
     }
     storeRaw(withoutNew)
-    expect(FightTestService.read().expertiseLevelMode).toBe('cumulative')
+    expect(FightTestService.read().expertiseLevels).toEqual([])
   })
 
-  // ---------- round-trip ----------
+  it('defaults expertiseLevels to [] when stored value is not an array', () => {
+    storeRaw(makeValidFightTest({ expertiseLevels: 'green' as never }))
+    expect(FightTestService.read().expertiseLevels).toEqual([])
+  })
 
-  it('round-trips full FightTest with both new fields', () => {
-    const ft = makeValidFightTest({ expertiseLevel: 'green', expertiseLevelMode: 'strict' })
+  it('round-trips full selection of levels', () => {
+    const ft = makeValidFightTest({ expertiseLevels: ['yellow', 'green', 'brown'] })
     FightTestService.write(ft)
-    const result = FightTestService.read()
-    expect(result.expertiseLevel).toBe('green')
-    expect(result.expertiseLevelMode).toBe('strict')
+    expect(FightTestService.read().expertiseLevels).toEqual(['yellow', 'green', 'brown'])
   })
 })

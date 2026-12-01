@@ -140,7 +140,7 @@ describe('KravMagaTrainerApp — fight-test session wiring (task 1.8)', () => {
     vi.spyOn(ftPane, 'getCurrentFightTest').mockReturnValue({
       id: 'adhoc', name: 'Adhoc',
       mode: 'PERFORMING', targetLevels: [], categories: [], side: null, shuffleMode: 'Random',
-      expertiseLevel: null, expertiseLevelMode: 'cumulative',
+      expertiseLevels: [],
     })
 
     const showNotification = vi.spyOn(app as any, 'showNotification')
@@ -165,7 +165,7 @@ describe('KravMagaTrainerApp — fight-test session wiring (task 1.8)', () => {
     vi.spyOn(ftPane, 'getCurrentFightTest').mockReturnValue({
       id: 'adhoc', name: 'Adhoc',
       mode: 'PERFORMING', targetLevels: [], categories: [], side: null, shuffleMode: 'Random',
-      expertiseLevel: null, expertiseLevelMode: 'cumulative',
+      expertiseLevels: [],
     })
 
     // AdhocFilterEngine returns real results from the loaded catalogue
@@ -203,7 +203,7 @@ describe('KravMagaTrainerApp — fight-test session wiring (task 1.8)', () => {
     vi.spyOn(ftPane, 'getCurrentFightTest').mockReturnValue({
       id: 'adhoc', name: 'Adhoc',
       mode: 'PERFORMING', targetLevels: [], categories: [], side: null, shuffleMode: 'Random',
-      expertiseLevel: null, expertiseLevelMode: 'cumulative',
+      expertiseLevels: [],
     })
     const { AdhocFilterEngine } = await import('../utils/AdhocFilterEngine')
     vi.spyOn(AdhocFilterEngine, 'filter').mockReturnValue([

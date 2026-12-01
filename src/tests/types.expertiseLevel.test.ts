@@ -134,10 +134,10 @@ describe('Technique.expertiseLevel field', () => {
 })
 
 // -----------------------------------------------------------------------
-// Req 1.5 — FightTest interface has expertiseLevel + expertiseLevelMode
+// Req 1.5 — FightTest interface has expertiseLevels array
 // -----------------------------------------------------------------------
 describe('FightTest new fields', () => {
-  it('accepts expertiseLevel: null (no restriction)', () => {
+  it('accepts expertiseLevels: [] (no restriction)', () => {
     const ft: FightTest = {
       id: 'adhoc',
       name: 'Adhoc',
@@ -146,14 +146,12 @@ describe('FightTest new fields', () => {
       categories: [],
       side: null,
       shuffleMode: 'Random',
-      expertiseLevel: null,
-      expertiseLevelMode: 'cumulative',
+      expertiseLevels: [],
     }
-    expect(ft.expertiseLevel).toBeNull()
-    expect(ft.expertiseLevelMode).toBe('cumulative')
+    expect(ft.expertiseLevels).toEqual([])
   })
 
-  it('accepts expertiseLevel with a specific level', () => {
+  it('accepts expertiseLevels with specific levels', () => {
     const ft: FightTest = {
       id: 'adhoc',
       name: 'Adhoc',
@@ -162,28 +160,25 @@ describe('FightTest new fields', () => {
       categories: [],
       side: null,
       shuffleMode: 'Random',
-      expertiseLevel: 'green',
-      expertiseLevelMode: 'strict',
+      expertiseLevels: ['green', 'blue'],
     }
-    expect(ft.expertiseLevel).toBe('green')
-    expect(ft.expertiseLevelMode).toBe('strict')
+    expect(ft.expertiseLevels).toEqual(['green', 'blue'])
   })
 })
 
 // -----------------------------------------------------------------------
-// Req 3.5 / derived — FightTestFilterValues includes the new fields
+// Req 3.5 / derived — FightTestFilterValues includes the new field
 // -----------------------------------------------------------------------
 describe('FightTestFilterValues includes new fields', () => {
-  it('can be constructed with expertiseLevel and expertiseLevelMode', () => {
+  it('can be constructed with expertiseLevels', () => {
     const fv: FightTestFilterValues = {
       mode: null,
       targetLevels: [],
       categories: [],
       side: null,
       shuffleMode: 'Random',
-      expertiseLevel: 'blue',
-      expertiseLevelMode: 'cumulative',
+      expertiseLevels: ['blue'],
     }
-    expect(fv.expertiseLevel).toBe('blue')
+    expect(fv.expertiseLevels).toEqual(['blue'])
   })
 })

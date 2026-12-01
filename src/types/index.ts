@@ -115,16 +115,10 @@ export interface FightTest {
   /** Technique ordering strategy for the session. Defaults to 'Random'. */
   shuffleMode: PlayMode
   /**
-   * Selected expertise-level filter. null means "any level" (no restriction) — Req 3.5 / 1.5.
+   * Selected expertise-level filter. Empty array means "any level" (no restriction).
+   * Each selected level is matched exactly (strict). Multiple levels = OR match.
    */
-  expertiseLevel: ExpertiseLevel | null
-  /**
-   * Filter mode used when expertiseLevel is non-null.
-   * 'strict'     — match only the selected level exactly.
-   * 'cumulative' — match the selected level and all levels ranked below it.
-   * Ignored when expertiseLevel is null.
-   */
-  expertiseLevelMode: 'strict' | 'cumulative'
+  expertiseLevels: ExpertiseLevel[]
 }
 
 /**

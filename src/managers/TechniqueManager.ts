@@ -25,7 +25,7 @@ export class TechniqueManager {
           { name: 'Head Left Right', expertiseLevel: 'yellow', modes:[MODES.PERFORMING, MODES.RESPONDING], file: 'rosh-smol-yamin.wav', category: 'Punches', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'LEFT' },
 
 //Strikes
-
+          { name: 'Palm Heel Left-Right-Left', modes:[MODES.PERFORMING, MODES.RESPONDING],file: 'Makat-pisat-yad-smol-yamin-smol-lefanim.wav', category: 'Strikes', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'LEFT' },
           { name: 'Head Left Palm Heel Strike', expertiseLevel: 'yellow', modes:[MODES.PERFORMING, MODES.RESPONDING], file: 'smol-makat-pisat-kaf-yad-le-panim.wav', category: 'Strikes', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'LEFT' },
           { name: 'Head Right Palm Heel Strike', expertiseLevel: 'yellow', modes:[MODES.PERFORMING, MODES.RESPONDING], file: 'yamin-makat-pisat-kaf-yad-le-panim.wav', category: 'Strikes', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'RIGHT' },
           { name: 'Left Back Fist', expertiseLevel: 'orange',  modes:[MODES.PERFORMING, MODES.RESPONDING],file: 'smol-makt-gav-yad-be-hatslafa.wav', category: 'Strikes', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'LEFT' },
@@ -108,6 +108,16 @@ export class TechniqueManager {
           { name: 'Left Defence From The Round House Kick. Break Through', expertiseLevel: 'brown', modes: [MODES.PERFORMING], file: 'smol-hagan-neged-beitat-magal-pritsa.wav', category: 'Defence', priority: 'medium', selected: true, weight: 1, targetLevel: 'CHEST', side: 'LEFT' },
           { name: 'Right Defence From The Round House Kick. Break Through', expertiseLevel: 'brown', modes: [MODES.PERFORMING], file: 'yamin-hagan-neged-beitat-magal-pritsa.wav', category: 'Defence', priority: 'medium', selected: true, weight: 1, targetLevel: 'CHEST', side: 'RIGHT' },
 
+          { name: 'Left External Defence Afainst The Round House Kick - Leg Sweep', modes: [MODES.PERFORMING], file: 'smol-hagana-hitsonit-neged-beitat-magal-lefanim-gziza.wav', category: 'Defence', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'LEFT' },
+          { name: 'Right External Defence Against The Round House Kick - Leg Sweep', modes: [MODES.PERFORMING], file: 'yamin-hagana-hitsonit-neged-beitat-magal-lefanim-gziza.wav', category: 'Defence', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'RIGHT' },
+
+          { name: 'Left External Defence Afainst The Round House Kick - Short Sweep', modes: [MODES.PERFORMING], file: 'smol-hagana-hitsonit-neged-magal-lefanim-taatua.wav', category: 'Defence', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'LEFT' },
+          { name: 'Right External Defence Against The Round House Kick - Short Sweep', modes: [MODES.PERFORMING], file: 'yamin-hagana-hitsonit-neged-magal-lefanim-taatua.wav', category: 'Defence', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'RIGHT' },
+
+
+          { name: 'Left Defence From The Back Round House Kick. Break Through', modes: [MODES.PERFORMING], file: 'smol-hagana-neged-beitat-magal-leahor-pritsa.wav', category: 'Defence', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'LEFT' },
+          { name: 'Right Defence From The Back Round House Kick. Break Through', modes: [MODES.PERFORMING], file: 'yamin-hagana-neged-beitat-magal-leahor-pritsa.wav', category: 'Defence', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'RIGHT' },
+
           ///Kicks
 
           { name: 'Left Question Mark Kick', expertiseLevel: 'yellow', modes: [MODES.PERFORMING, MODES.RESPONDING], file: 'smol-beitat-magal-be-hataya.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'LEFT' },
@@ -153,6 +163,8 @@ export class TechniqueManager {
           { name: 'Right Front Kick Left Round House Jump Kick', expertiseLevel: 'brown', modes: [MODES.PERFORMING, MODES.RESPONDING], file: 'yamin-beita-regila-u-beitat-nagal-benitur.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'RIGHT' },
           { name: 'Left Front Kick Right Round House Jump Kick', expertiseLevel: 'brown', modes: [MODES.PERFORMING, MODES.RESPONDING], file: 'smol-beita-regila-u-beitat-nagal-benitur.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'LEFT' },
 
+          { name: 'Right Front Kick And Round House Kick. Same Leg', modes: [MODES.PERFORMING, MODES.RESPONDING], file: 'yamin-beita-regila-ubeitat-magal-beota-regel.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'RIGHT' },
+          { name: 'Left Front Kick And Round House Kick. Same Leg', modes: [MODES.PERFORMING, MODES.RESPONDING], file: 'smol-beita-regila-ubeitat-magal-beota-regel.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'LEFT' },
 
           // { name: 'Heel Kick', expertiseLevel: 'None', file: 'smol-beitat-magal-gvoa.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'SHIN', side: 'RIGHT' },
 
@@ -224,7 +236,7 @@ export class TechniqueManager {
           { name: 'Left Internal Defence Against Straight Attack From Side. Dead Side', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'smol-hagana-pnimit-neged-dkira-yashara-meatsad-tsad-met.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'LEFT' },
           { name: 'Right Internal Defence Against Straight Attack From Side. Dead Side', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'yamin-hagana-pnimit-neged-dkira-yashara-meatsad-tsad-met.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'RIGHT' },
 
-        
+          
           //Knife Threats
 
           { name: 'Left Hand Knife Threat Blade To Throat.Straight Hand', expertiseLevel: 'blue', modes:[MODES.RESPONDING], file: 'smol-iyum-samin-hod-lagugoret-leyad-kir.wav', category: 'Knife', priority: 'high', selected: true, weight: 1, targetLevel: 'NECK', side: 'LEFT' },
@@ -259,7 +271,9 @@ export class TechniqueManager {
             { name: 'Release From Tight Choke on the ground.', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'shihrur-me-hanika-tsnuda-be-shkiva.wav', category: 'Choke', priority: 'medium', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
             { name: 'Release From Side Choke on the ground.', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'shihrur-me-hanika-me-hatsad-be-shkiva.wav', category: 'Choke', priority: 'medium', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
             { name: 'Side Choke on the ground.', expertiseLevel: 'blue', modes: [MODES.RESPONDING], file: 'hanika-me-hatsad-be-shkiva.wav', category: 'Choke', priority: 'medium', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
-
+//Release from chokes
+            { name: 'Release From Choke Next To Wall Not Tight', modes: [MODES.PERFORMING], file: 'shihrur-me-hanika-la-kir-lo-tsmuda.wav', category: 'Choke', priority: 'medium', selected: true, weight: 1, targetLevel: 'CHEST', side: 'RIGHT' },
+            { name: 'Release From Tight Choke Next To Wall', modes: [MODES.PERFORMING], file: 'shihrur-me-hanika-la-kir-tsmuda-me-lefanim.wav', category: 'Choke', priority: 'medium', selected: true, weight: 1, targetLevel: 'CHEST', side: 'RIGHT' },
 
           //Kick Defence
 /*
@@ -283,6 +297,14 @@ export class TechniqueManager {
           // { name: 'Defense Against Gun Front', expertiseLevel: 'None', file: 'smol-beitat-magal-gvoa.wav', category: 'Weapons', priority: 'high', selected: true, weight: 1, targetLevel: 'CHEST', side: 'RIGHT' }
           { name: 'Fall Prevention Grab Calves In Front To Take Down', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'mniat-nefila-ne-havikat-shokaim-melefanim-le-apala.wav', category: 'Defenses/Grabs', priority: 'high', selected: true, weight: 1, targetLevel: 'HIP', side: 'RIGHT' },
           { name: 'Grab Calves In Front To Take Down', expertiseLevel: 'blue', modes: [MODES.RESPONDING ],file: 'havikat-shokaim-me-lefanim-le-apala.wav', category: 'Take Down', priority: 'high', selected: true, weight: 1, targetLevel: 'HIP', side: 'RIGHT' },
+//Release from Grab
+     
+      { name: 'Left Arm around the neck from behind – a hold on the nape; the defender is bent forward.', modes: [MODES.PERFORMING, MODES.RESPONDING], file: 'smol-havikat-tsavar-meahor-batiah-al-haoref-magen-kafuf-lefanim.wav', category: 'Defenses/Grabs', priority: 'high', selected: true, weight: 1, targetLevel: 'NECK', side: 'LEFT' },
+       { name: 'Right Arm around the neck from behind – a hold on the nape; the defender is bent forward.', modes: [MODES.PERFORMING, MODES.RESPONDING], file: 'yamin-havikat-tsavar-meahor-batiah-al-haoref-magen-kafuf-lefanim.wav', category: 'Defenses/Grabs', priority: 'high', selected: true, weight: 1, targetLevel: 'NECK', side: 'RIGHT' },
+         
+         
+         //Grabs
+          { name: 'Grab Calves In Front To Take Down', modes: [MODES.RESPONDING ],file: 'havikat-shokaim-me-lefanim-le-apala.wav', category: 'Take Down', priority: 'high', selected: true, weight: 1, targetLevel: 'HIP', side: 'RIGHT' },
     ]
   }
 

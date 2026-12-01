@@ -1533,3 +1533,15 @@
     content: ' Current';
   }
 }
+
+/* Expertise level badge — orange override (Bootstrap bg-warning is too similar to yellow) */
+.el-badge--orange {
+  background-color: #fd7e14 !important; /* Bootstrap $orange */
+  color: #fff !important;
+}
+
+/* Expertise level badge — brown override (Bootstrap bg-secondary is gray) */
+.el-badge--brown {
+  background-color: #795548 !important; /* material brown */
+  color: #fff !important;
+}

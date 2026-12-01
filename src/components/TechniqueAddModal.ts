@@ -1,6 +1,5 @@
 import { Technique, FightListTechnique, Mode } from '../types';
-import { buildExpertiseLevelFilterControl, expertiseLevelBadgeHtml, ExpertiseLevelFilterControl } from './ExpertiseLevelFilterControl';
-import { expertiseLevelRank } from '../types/index';
+import { buildExpertiseLevelMultiFilterControl, expertiseLevelBadgeHtml, ExpertiseLevelMultiFilterControl } from './ExpertiseLevelFilterControl';
 
 export interface TechniqueAddModalOptions {
   onTechniqueSelect: (technique: FightListTechnique) => void;
@@ -35,7 +34,7 @@ export class TechniqueAddModal {
   private techniques: Technique[];
   private filteredTechniques: Technique[];
   private options: TechniqueAddModalOptions;
-  private elControl: ExpertiseLevelFilterControl | null = null;
+  private elControl: ExpertiseLevelMultiFilterControl | null = null;
 
   constructor(techniques: Technique[], options: TechniqueAddModalOptions) {
     this.techniques = techniques;
@@ -102,9 +101,9 @@ export class TechniqueAddModal {
 
     // Mount expertise-level filter control
     const elContainer = this.modal.querySelector('.technique-add-modal__el-filter') as HTMLElement;
-    const elCtrl = buildExpertiseLevelFilterControl(() => this.filterTechniques());
+    const elCtrl = buildExpertiseLevelMultiFilterControl(() => this.filterTechniques());
     this.elControl = elCtrl;
-    elCtrl.populate({ expertiseLevel: null, expertiseLevelMode: 'cumulative' });
+    elCtrl.populate({ expertiseLevels: [] });
     elContainer.appendChild(elCtrl.element);
 
     // Initial render
@@ -181,20 +180,14 @@ export class TechniqueAddModal {
   private filterTechniques(): void {
     const searchTerm = this.searchInput.value.toLowerCase();
     const categoryFilter = this.categoryFilter.value;
-    const elValues = this.elControl?.getValues()
-                   ?? { expertiseLevel: null, expertiseLevelMode: 'cumulative' as const };
+    const elValues = this.elControl?.getValues() ?? { expertiseLevels: [] };
 
     this.filteredTechniques = this.techniques.filter(technique => {
       const matchesSearch = technique.name.toLowerCase().includes(searchTerm);
       const matchesCategory = !categoryFilter || technique.category === categoryFilter;
       let matchesLevel = true;
-      if (elValues.expertiseLevel !== null) {
-        if (elValues.expertiseLevelMode === 'strict') {
-          matchesLevel = technique.expertiseLevel === elValues.expertiseLevel;
-        } else {
-          matchesLevel = expertiseLevelRank(technique.expertiseLevel)
-                      <= expertiseLevelRank(elValues.expertiseLevel);
-        }
+      if (elValues.expertiseLevels.length > 0) {
+        matchesLevel = elValues.expertiseLevels.includes(technique.expertiseLevel);
       }
       return matchesSearch && matchesCategory && matchesLevel;
     });

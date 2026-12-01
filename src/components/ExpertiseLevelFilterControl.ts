@@ -28,6 +28,28 @@ export interface ExpertiseLevelFilterControl {
 }
 
 // ---------------------------------------------------------------------------
+// Multi-select variant interfaces
+// ---------------------------------------------------------------------------
+
+/**
+ * Values for the multi-select expertise level filter.
+ * An empty array means "any level" (no restriction).
+ */
+export interface ExpertiseLevelMultiFilterValues {
+  expertiseLevels: ExpertiseLevel[]
+}
+
+/**
+ * External API surface of the multi-select control returned by
+ * `buildExpertiseLevelMultiFilterControl`.
+ */
+export interface ExpertiseLevelMultiFilterControl {
+  element: HTMLElement
+  getValues(): ExpertiseLevelMultiFilterValues
+  populate(values: ExpertiseLevelMultiFilterValues): void
+}
+
+// ---------------------------------------------------------------------------
 // Badge colour map
 // ---------------------------------------------------------------------------
 
@@ -40,7 +62,7 @@ const BADGE_CLASS_MAP: Readonly<Record<ExpertiseLevel, string>> = {
   orange: 'bg-warning text-dark el-badge--orange',
   green: 'bg-success text-white',
   blue: 'bg-primary text-white',
-  brown: 'bg-secondary text-white',
+  brown: 'bg-secondary text-white el-badge--brown',
   'black-dan-1': 'bg-dark text-white',
 }
 
@@ -239,4 +261,125 @@ function _checkRadioByValue(group: HTMLElement, value: string): void {
   group.querySelectorAll<HTMLInputElement>('input[type="radio"]').forEach(input => {
     input.checked = input.value === value
   })
+}
+
+// ---------------------------------------------------------------------------
+// Multi-select control factory
+// ---------------------------------------------------------------------------
+
+/**
+ * Builds and returns an `ExpertiseLevelMultiFilterControl` — a multi-select
+ * expertise-level filter using checkboxes styled as toggle buttons.
+ *
+ * Behaviour:
+ *   - "Any" button: when active (no specific levels selected) all techniques
+ *     pass. Clicking it clears any specific selections.
+ *   - Level buttons: each is an independent toggle. Selecting any specific
+ *     level deactivates "Any". Deselecting all specific levels reactivates
+ *     "Any" automatically.
+ *
+ * `onChange` is called after every user interaction.
+ */
+export function buildExpertiseLevelMultiFilterControl(
+  onChange: (values: ExpertiseLevelMultiFilterValues) => void,
+): ExpertiseLevelMultiFilterControl {
+
+  // ── Root wrapper ──────────────────────────────────────────────────────────
+  const wrapper = document.createElement('div')
+  wrapper.className = 'mb-3'
+
+  // ── Label ─────────────────────────────────────────────────────────────────
+  const label = document.createElement('label')
+  label.className = 'form-label fw-semibold'
+  label.innerHTML =
+    'Expertise Level <small class="text-muted fw-normal">(none = any)</small>'
+  wrapper.appendChild(label)
+
+  // ── Button group ──────────────────────────────────────────────────────────
+  const levelGroup = document.createElement('div')
+  levelGroup.setAttribute('role', 'group')
+  levelGroup.setAttribute('aria-label', 'Expertise level')
+  levelGroup.className = 'btn-group d-flex flex-wrap gap-1'
+
+  // "Any" pseudo-toggle — not a real checkbox; handled manually
+  const anyBtn = document.createElement('button')
+  anyBtn.type = 'button'
+  anyBtn.className = 'btn btn-outline-secondary btn-sm active'
+  anyBtn.style.minHeight = '44px'
+  anyBtn.textContent = 'Any'
+  anyBtn.dataset['value'] = ''
+  levelGroup.appendChild(anyBtn)
+
+  // One checkbox-toggle per level
+  const checkboxInputs: HTMLInputElement[] = []
+
+  EXPERTISE_LEVELS.forEach(level => {
+    const id = `el-multi-${level}`
+    const displayLabel = level.replace(/-/g, ' ').replace(/^\w/, c => c.toUpperCase())
+
+    const input = document.createElement('input')
+    input.type = 'checkbox'
+    input.className = 'btn-check'
+    input.id = id
+    input.value = level
+    input.autocomplete = 'off'
+
+    const btn = document.createElement('label')
+    btn.className = 'btn btn-outline-secondary btn-sm'
+    btn.htmlFor = id
+    btn.style.minHeight = '44px'
+    btn.textContent = displayLabel
+
+    levelGroup.appendChild(input)
+    levelGroup.appendChild(btn)
+    checkboxInputs.push(input)
+  })
+
+  wrapper.appendChild(levelGroup)
+
+  // ── Helpers ───────────────────────────────────────────────────────────────
+
+  function selectedLevels(): ExpertiseLevel[] {
+    return checkboxInputs
+      .filter(i => i.checked)
+      .map(i => i.value as ExpertiseLevel)
+  }
+
+  function syncAnyButton(): void {
+    const hasSelection = checkboxInputs.some(i => i.checked)
+    if (hasSelection) {
+      anyBtn.classList.remove('active')
+    } else {
+      anyBtn.classList.add('active')
+    }
+  }
+
+  // ── Event wiring ──────────────────────────────────────────────────────────
+
+  // Clicking "Any" clears all specific selections
+  anyBtn.addEventListener('click', () => {
+    checkboxInputs.forEach(i => { i.checked = false })
+    syncAnyButton()
+    onChange(getValues())
+  })
+
+  // Selecting a specific level deactivates "Any" automatically
+  levelGroup.addEventListener('change', () => {
+    syncAnyButton()
+    onChange(getValues())
+  })
+
+  // ── Control API ───────────────────────────────────────────────────────────
+
+  function getValues(): ExpertiseLevelMultiFilterValues {
+    return { expertiseLevels: selectedLevels() }
+  }
+
+  function populate(values: ExpertiseLevelMultiFilterValues): void {
+    const set = new Set(values.expertiseLevels)
+    checkboxInputs.forEach(i => { i.checked = set.has(i.value as ExpertiseLevel) })
+    syncAnyButton()
+  }
+
+  return { element: wrapper, getValues, populate }
 }

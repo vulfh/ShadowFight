@@ -1,5 +1,5 @@
 import { STORAGE_KEYS } from '../constants/storage'
-import { FightTest } from '../types/index'
+import { FightTest, EXPERTISE_LEVELS, ExpertiseLevel } from '../types/index'
 
 /**
  * Persistence service for the single adhoc FightTest configuration.
@@ -24,6 +24,7 @@ export class FightTestService {
   /**
    * Immutable default state used when localStorage is empty or corrupt.
    * Mode intentionally null so the user must make an explicit choice.
+   * expertiseLevels [] = "any level" (no restriction).
    */
   static readonly DEFAULT: Readonly<FightTest> = Object.freeze({
     id: FightTestService.ADHOC_ID,
@@ -33,6 +34,7 @@ export class FightTestService {
     categories: [],
     side: null,
     shuffleMode: 'Random',
+    expertiseLevels: [],
   } satisfies FightTest)
 
   // -------------------------------------------------------------------------
@@ -54,7 +56,20 @@ export class FightTestService {
       if (!FightTestService.isValidFightTest(parsed)) {
         return { ...FightTestService.DEFAULT }
       }
-      return parsed
+
+      // Validate / normalise expertise-level field.
+      // May be absent in data written before this feature was added,
+      // or stored in the old { expertiseLevel, expertiseLevelMode } shape.
+      const obj = parsed as unknown as Record<string, unknown>
+
+      const rawLevels = obj['expertiseLevels']
+      const expertiseLevels: FightTest['expertiseLevels'] = Array.isArray(rawLevels)
+        ? (rawLevels as unknown[]).filter(
+            (v): v is ExpertiseLevel => EXPERTISE_LEVELS.includes(v as ExpertiseLevel)
+          )
+        : []
+
+      return { ...parsed, expertiseLevels }
     } catch {
       return { ...FightTestService.DEFAULT }
     }

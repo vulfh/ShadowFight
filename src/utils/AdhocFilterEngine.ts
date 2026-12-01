@@ -26,8 +26,10 @@ export class AdhocFilterEngine {
    *                    technique.targetLevel must be in ft.targetLevels.
    *   3. Category    — skipped when ft.categories is empty; otherwise
    *                    technique.category must be in ft.categories.
-   *   4. Side        — skipped when ft.side is null or 'BOTH'; otherwise
-   *                    technique.side must equal ft.side.
+   *   4. Side          — skipped when ft.side is null or 'BOTH'; otherwise
+   *                      technique.side must equal ft.side.
+   *   5. ExpertiseLevel — skipped when ft.expertiseLevels is empty; otherwise
+   *                       technique.expertiseLevel must be in ft.expertiseLevels.
    */
   static filter(catalogue: Technique[], ft: FightTest): Technique[] {
     return catalogue.filter(
@@ -35,7 +37,8 @@ export class AdhocFilterEngine {
         AdhocFilterEngine.passesMode(t, ft) &&
         AdhocFilterEngine.passesTargetLevel(t, ft) &&
         AdhocFilterEngine.passesCategory(t, ft) &&
-        AdhocFilterEngine.passesSide(t, ft)
+        AdhocFilterEngine.passesSide(t, ft) &&
+        AdhocFilterEngine.passesExpertiseLevel(t, ft)
     )
   }
 
@@ -64,5 +67,16 @@ export class AdhocFilterEngine {
   private static passesSide(t: Technique, ft: FightTest): boolean {
     if (ft.side === null || ft.side === 'BOTH') return true
     return t.side === ft.side
+  }
+
+  /**
+   * Dimension 5: expertise level.
+   * Empty array = no restriction (pass all).
+   * Otherwise technique.expertiseLevel must be one of the selected levels.
+   */
+  private static passesExpertiseLevel(t: Technique, ft: FightTest): boolean {
+    if (ft.expertiseLevels.length === 0) return true
+    const techLevel = t.expertiseLevel ?? 'yellow'
+    return ft.expertiseLevels.includes(techLevel)
   }
 }

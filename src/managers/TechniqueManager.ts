@@ -32,6 +32,8 @@ export class TechniqueManager {
           { name: 'Right Back Fist', expertiseLevel: 'orange', modes:[MODES.PERFORMING, MODES.RESPONDING], file: 'yamin-makt-gav-yad-be-hatslafa.wav', category: 'Strikes', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'RIGHT' },
           { name: 'Left Back Fist.Rotational Motion', expertiseLevel: 'orange',  modes:[MODES.PERFORMING, MODES.RESPONDING],file: 'smol-makat-gav-yad-be-hatslafa-be-sivuv.wav', category: 'Strikes', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'LEFT' },
           { name: 'Right Back Fist. Rotational Motion', expertiseLevel: 'orange', modes:[MODES.PERFORMING, MODES.RESPONDING], file: 'yamin-makat-gav-yad-be-hatslafa-be-sivuv.wav', category: 'Strikes', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'RIGHT' },
+          { name: 'Left Hammer Strike From The side', expertiseLevel: 'orange', modes:[MODES.PERFORMING, MODES.RESPONDING],file: 'smol-makat-patish-me-hatsad.wav', category: 'Strikes', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'LEFT' },
+          { name: 'Rigth Hammer Strike From The Side', expertiseLevel: 'orange', modes:[MODES.PERFORMING, MODES.RESPONDING], file: 'yamin-makat-patish-me-hatsad.wav', category: 'Strikes', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'LEFT' },
           // { name: 'Cross Body Punch', expertiseLevel: 'None', file: 'smol-beitat-magal-gvoa.wav', category: 'Punches', priority: 'medium', selected: true, weight: 1, targetLevel: 'CHEST', side: 'LEFT' },
           // { name: 'Hook Punch', expertiseLevel: 'None', file: 'smol-beitat-magal-gvoa.wav', category: 'Punches', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'RIGHT' },
           // { name: 'Uppercut Punch', expertiseLevel: 'None', file: 'smol-beitat-magal-gvoa.wav', category: 'Punches', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'LEFT' },
@@ -151,20 +153,28 @@ export class TechniqueManager {
           { name: 'Left Underhook Back And Front Kick', expertiseLevel: 'blue', modes:[MODES.PERFORMING, MODES.RESPONDING], file: 'smol-gziza-kidmit-ve-ahorit.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'FOOT', side: 'LEFT' },
           { name: 'Right Underhook Back And Front Kick', expertiseLevel: 'blue', modes:[MODES.PERFORMING, MODES.RESPONDING], file: 'yamin-gziza-kidmit-ve-ahorit.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'FOOT', side: 'RIGHT' },
 
-          { name: 'Right Regular Hill Kick To Chin', expertiseLevel: 'brown', modes: [MODES.PERFORMING, MODES.RESPONDING], file: 'yamin-beita-regila-im-akev-le-santer.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'RIGHT' },
-          { name: 'Left Regular Hill Kick To Chin', expertiseLevel: 'brown', modes: [MODES.PERFORMING, MODES.RESPONDING], file: 'smol-beita-regila-im-akev-le-santer.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'RIGHT' },
+          { name: 'Right Regular Hill Kick To Chin', expertiseLevel: 'brown', modes: [MODES.RESPONDING], file: 'yamin-beita-regila-im-akev-le-santer.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'RIGHT' },
+          { name: 'Left Regular Hill Kick To Chin', expertiseLevel: 'brown', modes: [MODES.RESPONDING], file: 'smol-beita-regila-im-akev-le-santer.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'RIGHT' },
+
+          { name: 'Right Regular Hill Kick To Chin', expertiseLevel: 'orange', modes: [MODES.PERFORMING], file: 'yamin-beita-regila-im-akev-le-santer.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'RIGHT' },
+          { name: 'Left Regular Hill Kick To Chin', expertiseLevel: 'orange', modes: [MODES.PERFORMING], file: 'smol-beita-regila-im-akev-le-santer.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'RIGHT' },
+
 
           { name: 'Right Regular Backward Kick', expertiseLevel: 'yellow', modes: [MODES.PERFORMING, MODES.RESPONDING], file: 'yamin-beita-regila-leahor.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'RIGHT' },
           { name: 'Left Regular Backward Kick', expertiseLevel: 'yellow', modes: [MODES.PERFORMING, MODES.RESPONDING], file: 'smol-beita-regila-leahor.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'LEFT' },
 
-          { name: 'Right Snooker Backward Kick', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'yamin-beitat-snukeret-leahor.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'GROIN', side: 'RIGHT' },
-          { name: 'Left Snooker Backward Kick', expertiseLevel: 'blue', modes: [MODES.PERFORMING], file: 'smol-beitat-snukeret-leahor.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'GROIN', side: 'LEFT' },
+          { name: 'Right Snooker Backward Kick', expertiseLevel: 'orange', modes: [MODES.PERFORMING], file: 'yamin-beitat-snukeret-leahor.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'GROIN', side: 'RIGHT' },
+          { name: 'Left Snooker Backward Kick', expertiseLevel: 'orange', modes: [MODES.PERFORMING], file: 'smol-beitat-snukeret-leahor.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'GROIN', side: 'LEFT' },
 
           { name: 'Right Front Kick Left Round House Jump Kick', expertiseLevel: 'brown', modes: [MODES.PERFORMING, MODES.RESPONDING], file: 'yamin-beita-regila-u-beitat-nagal-benitur.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'RIGHT' },
           { name: 'Left Front Kick Right Round House Jump Kick', expertiseLevel: 'brown', modes: [MODES.PERFORMING, MODES.RESPONDING], file: 'smol-beita-regila-u-beitat-nagal-benitur.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'LEFT' },
 
           { name: 'Right Front Kick And Round House Kick. Same Leg', expertiseLevel: 'green',modes: [MODES.PERFORMING, MODES.RESPONDING], file: 'yamin-beita-regila-ubeitat-magal-beota-regel.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'RIGHT' },
           { name: 'Left Front Kick And Round House Kick. Same Leg',expertiseLevel: 'green', modes: [MODES.PERFORMING, MODES.RESPONDING], file: 'smol-beita-regila-ubeitat-magal-beota-regel.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'HEAD', side: 'LEFT' },
+
+          { name: 'Left Defending Front Kick', expertiseLevel: 'orange', modes:[MODES.PERFORMING, MODES.RESPONDING], file: 'smol-beitat-hagana-lefanim.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'FOOT', side: 'LEFT' },
+          { name: 'Right Defending Front Kick', expertiseLevel: 'orange', modes:[MODES.PERFORMING, MODES.RESPONDING], file: 'yamin-beitat-hagana-lefanim.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'FOOT', side: 'RIGHT' },
+
 
           // { name: 'Heel Kick', expertiseLevel: 'None', file: 'smol-beitat-magal-gvoa.wav', category: 'Kicks', priority: 'medium', selected: true, weight: 1, targetLevel: 'SHIN', side: 'RIGHT' },
 

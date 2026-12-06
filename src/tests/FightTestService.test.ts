@@ -27,6 +27,7 @@ function makeValidFightTest(overrides: Partial<FightTest> = {}): FightTest {
     categories: [],
     side: null,
     shuffleMode: 'Random',
+    expertiseLevels: [],
     ...overrides,
   }
 }

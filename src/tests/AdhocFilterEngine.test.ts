@@ -63,6 +63,7 @@ function makeTechnique(overrides: Partial<Technique> = {}): Technique {
     targetLevel: 'HEAD',
     side: 'LEFT',
     modes: ['PERFORMING', 'RESPONDING'],
+    expertiseLevel: 'yellow',
     ...overrides,
   }
 }
@@ -80,6 +81,7 @@ function makeFightTest(overrides: Partial<FightTest> = {}): FightTest {
     categories: [],
     side: null,
     shuffleMode: 'Random',
+    expertiseLevels: [],
     ...overrides,
   }
 }
@@ -523,6 +525,192 @@ describe('AdhocFilterEngine.filter — PBT #6: side BOTH ≡ null', () => {
       const withNull = AdhocFilterEngine.filter(cat, { ...ft, side: null })
 
       expect(withBoth).toEqual(withNull)
+    }
+  })
+})
+
+// ---------------------------------------------------------------------------
+// Task 3 — Expertise Level filter (Req 4.1–4.6)
+// ---------------------------------------------------------------------------
+
+import { EXPERTISE_LEVELS } from '../types/index'
+import type { ExpertiseLevel } from '../types/index'
+
+const ALL_EXPERTISE_LEVELS: readonly ExpertiseLevel[] = EXPERTISE_LEVELS
+
+// ---------------------------------------------------------------------------
+// Req 4.1 — expertiseLevels empty = no restriction (pass all)
+// ---------------------------------------------------------------------------
+
+describe('AdhocFilterEngine.filter — expertiseLevels (empty = any)', () => {
+  it('includes all techniques when expertiseLevels is empty', () => {
+    const cat = ALL_EXPERTISE_LEVELS.map(el => makeTechnique({ expertiseLevel: el }))
+    const result = AdhocFilterEngine.filter(cat, makeFightTest({ expertiseLevels: [] }))
+    expect(result).toHaveLength(cat.length)
+  })
+})
+
+// ---------------------------------------------------------------------------
+// Req 4.2 — single level selected: only exact level matches
+// ---------------------------------------------------------------------------
+
+describe('AdhocFilterEngine.filter — expertiseLevels (single level)', () => {
+  it('includes only techniques whose expertiseLevel exactly matches the filter', () => {
+    const cat = [
+      makeTechnique({ expertiseLevel: 'yellow' }),
+      makeTechnique({ expertiseLevel: 'green' }),
+      makeTechnique({ expertiseLevel: 'blue' }),
+    ]
+    const result = AdhocFilterEngine.filter(
+      cat,
+      makeFightTest({ expertiseLevels: ['green'] })
+    )
+    expect(result).toHaveLength(1)
+    expect(result[0].expertiseLevel).toBe('green')
+  })
+
+  it('returns empty array when no technique matches the exact level', () => {
+    const cat = [
+      makeTechnique({ expertiseLevel: 'yellow' }),
+      makeTechnique({ expertiseLevel: 'orange' }),
+    ]
+    const result = AdhocFilterEngine.filter(
+      cat,
+      makeFightTest({ expertiseLevels: ['black-dan-1'] })
+    )
+    expect(result).toHaveLength(0)
+  })
+})
+
+// ---------------------------------------------------------------------------
+// Req 4.3 — multiple levels selected: OR match
+// ---------------------------------------------------------------------------
+
+describe('AdhocFilterEngine.filter — expertiseLevels (multiple levels)', () => {
+  it('includes techniques matching any of the selected levels', () => {
+    const cat = ALL_EXPERTISE_LEVELS.map(el => makeTechnique({ expertiseLevel: el }))
+    const result = AdhocFilterEngine.filter(
+      cat,
+      makeFightTest({ expertiseLevels: ['yellow', 'orange', 'green'] })
+    )
+    expect(result).toHaveLength(3)
+    result.forEach(t => expect(['yellow', 'orange', 'green']).toContain(t.expertiseLevel))
+  })
+
+  it('includes only the lowest level when only "yellow" is selected', () => {
+    const cat = ALL_EXPERTISE_LEVELS.map(el => makeTechnique({ expertiseLevel: el }))
+    const result = AdhocFilterEngine.filter(
+      cat,
+      makeFightTest({ expertiseLevels: ['yellow'] })
+    )
+    expect(result).toHaveLength(1)
+    expect(result[0].expertiseLevel).toBe('yellow')
+  })
+
+  it('includes all techniques when all levels are selected', () => {
+    const cat = ALL_EXPERTISE_LEVELS.map(el => makeTechnique({ expertiseLevel: el }))
+    const result = AdhocFilterEngine.filter(
+      cat,
+      makeFightTest({ expertiseLevels: [...ALL_EXPERTISE_LEVELS] })
+    )
+    expect(result).toHaveLength(ALL_EXPERTISE_LEVELS.length)
+  })
+
+  it('excludes techniques not in the selected set', () => {
+    const cat = [
+      makeTechnique({ expertiseLevel: 'blue' }),
+      makeTechnique({ expertiseLevel: 'brown' }),
+      makeTechnique({ expertiseLevel: 'black-dan-1' }),
+    ]
+    const result = AdhocFilterEngine.filter(
+      cat,
+      makeFightTest({ expertiseLevels: ['blue'] })
+    )
+    expect(result).toHaveLength(1)
+    expect(result[0].expertiseLevel).toBe('blue')
+  })
+})
+
+// ---------------------------------------------------------------------------
+// Req 4.4 — Expertise level is the fifth conjunctive dimension
+// A technique must pass ALL five filters to appear in the result.
+// ---------------------------------------------------------------------------
+
+describe('AdhocFilterEngine.filter — expertiseLevel conjunctive with other dimensions', () => {
+  it('expertise level filter stacks with mode, category, side, and targetLevel filters', () => {
+    const pass = makeTechnique({
+      modes: ['PERFORMING'],
+      category: 'Punches',
+      side: 'LEFT',
+      targetLevel: 'HEAD',
+      expertiseLevel: 'orange',
+    })
+    const failExpertise = makeTechnique({
+      modes: ['PERFORMING'],
+      category: 'Punches',
+      side: 'LEFT',
+      targetLevel: 'HEAD',
+      expertiseLevel: 'blue',       // not in ['yellow', 'orange']
+    })
+    const failMode = makeTechnique({
+      modes: ['RESPONDING'],
+      category: 'Punches',
+      side: 'LEFT',
+      targetLevel: 'HEAD',
+      expertiseLevel: 'yellow',
+    })
+
+    const ft = makeFightTest({
+      mode: 'PERFORMING',
+      categories: ['Punches'],
+      side: 'LEFT',
+      targetLevels: ['HEAD'],
+      expertiseLevels: ['yellow', 'orange'],
+    })
+
+    const result = AdhocFilterEngine.filter([pass, failExpertise, failMode], ft)
+    expect(result).toHaveLength(1)
+    expect(result[0]).toBe(pass)
+  })
+})
+
+// ---------------------------------------------------------------------------
+// Req 4.5 — Existing four predicates are unchanged
+// A FightTest with expertiseLevel=null produces identical results to before
+// ---------------------------------------------------------------------------
+
+describe('AdhocFilterEngine.filter — no regression on expertiseLevels empty', () => {
+  it('filter with expertiseLevels=[] does not alter results compared to before the feature', () => {
+    const cat = [
+      makeTechnique({ modes: ['PERFORMING'], category: 'Kicks', side: 'RIGHT', expertiseLevel: 'black-dan-1' }),
+      makeTechnique({ modes: ['PERFORMING'], category: 'Punches', side: 'LEFT', expertiseLevel: 'yellow' }),
+      makeTechnique({ modes: ['RESPONDING'], category: 'Kicks', side: 'RIGHT', expertiseLevel: 'green' }),
+    ]
+    const ft = makeFightTest({ mode: 'PERFORMING', categories: ['Kicks'], expertiseLevels: [] })
+    const result = AdhocFilterEngine.filter(cat, ft)
+    // Only PERFORMING + Kicks passes; expertiseLevels=[] means no restriction
+    expect(result).toHaveLength(1)
+    expect(result[0].category).toBe('Kicks')
+    expect(result[0].modes).toContain('PERFORMING')
+  })
+})
+
+// ---------------------------------------------------------------------------
+// PBT — null level is a superset of any non-null level (Req 4.6)
+// ---------------------------------------------------------------------------
+
+describe('AdhocFilterEngine.filter — PBT: empty levels is superset', () => {
+  it('result with expertiseLevels=[] is a superset of result with any non-empty levels for 50 pairs', () => {
+    const rand = makeLcg(2048)
+    for (let i = 0; i < 50; i++) {
+      const cat = randomCatalogue(rand)
+      const ft = randomFightTest(rand)
+      const level = pickRandom([...ALL_EXPERTISE_LEVELS], rand)
+
+      const withLevel = AdhocFilterEngine.filter(cat, { ...ft, expertiseLevels: [level] })
+      const withoutLevel = AdhocFilterEngine.filter(cat, { ...ft, expertiseLevels: [] })
+
+      withLevel.forEach(t => expect(withoutLevel).toContain(t))
     }
   })
 })

@@ -1,6 +1,7 @@
 import type { Technique, FightTestFilterValues, TargetLevel, TechniqueCategory, Side } from '../types/index'
 import type { Mode } from '../constants/modes'
 import { PLAY_MODES } from '../types/playMode'
+import { buildExpertiseLevelMultiFilterControl, ExpertiseLevelMultiFilterControl } from './ExpertiseLevelFilterControl'
 
 /**
  * FightTestFilterForm — renders the Adhoc Fight Test filter form and manages
@@ -93,11 +94,19 @@ export class FightTestFilterForm {
     if (this.shuffleSelect) {
       this.shuffleSelect.value = values.shuffleMode
     }
+
+    // Expertise Level
+    this.elControl?.populate({
+      expertiseLevels: values.expertiseLevels,
+    })
   }
 
   /**
    * Reads current control state and returns a snapshot.
    * No side effects — DOM is not modified.
+   *
+   * Note: expertiseLevel fields return their defaults here until
+   * ExpertiseLevelFilterControl is mounted in Task 5.
    */
   getValues(): FightTestFilterValues {
     return {
@@ -108,6 +117,7 @@ export class FightTestFilterForm {
       shuffleMode: this.shuffleSelect
         ? (this.shuffleSelect.value as FightTestFilterValues['shuffleMode'])
         : 'Random',
+      ...( this.elControl?.getValues() ?? { expertiseLevels: [] } ),
     }
   }
 
@@ -144,6 +154,7 @@ export class FightTestFilterForm {
   private sideGroup: HTMLElement | null = null
   private shuffleSelect: HTMLSelectElement | null = null
   private modeError: HTMLElement | null = null
+  private elControl: ExpertiseLevelMultiFilterControl | null = null
 
   // -------------------------------------------------------------------------
   // Build helpers
@@ -180,6 +191,11 @@ export class FightTestFilterForm {
 
     // Shuffle Mode
     form.appendChild(this.buildShuffleSelect(notify))
+
+    // Expertise Level
+    const elSection = buildExpertiseLevelMultiFilterControl(notify)
+    this.elControl = elSection
+    form.appendChild(elSection.element)
 
     return form
   }
